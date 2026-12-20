@@ -1,0 +1,13 @@
+method,preprocessing,clahe_settings,split,n_nuclei,constant_frames_flagged,accuracy,balanced_accuracy,f1_pos1
+A,raw_original,yok (ham piksel),val,753,0,0.695883,0.693512,0.719018
+A,raw_original,yok (ham piksel),test,757,0,0.642008,0.641161,0.660826
+B,raw_original,yok (ham piksel),val,783,0,0.646232,0.646641,0.655901
+B,raw_original,yok (ham piksel),test,846,0,0.619385,0.617551,0.651515
+A,minmax,"yok (kare min-max [0,1])",val,753,0,0.586985,0.582912,0.628435
+A,minmax,"yok (kare min-max [0,1])",test,757,0,0.542933,0.541077,0.586124
+B,minmax,"yok (kare min-max [0,1])",val,783,0,0.592593,0.593435,0.617964
+B,minmax,"yok (kare min-max [0,1])",test,846,0,0.568558,0.565549,0.621762
+A,clahe,"clipLimit=2.0, tileGridSize=(8,8)",val,753,0,0.602922,0.599672,0.637576
+A,clahe,"clipLimit=2.0, tileGridSize=(8,8)",test,757,0,0.566711,0.565336,0.599022
+B,clahe,"clipLimit=2.0, tileGridSize=(8,8)",val,783,0,0.591315,0.592054,0.613527
+B,clahe,"clipLimit=2.0, tileGridSize=(8,8)",test,846,0,0.570922,0.568585,0.61424

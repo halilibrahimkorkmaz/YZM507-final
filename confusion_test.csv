@@ -1,0 +1,13 @@
+split,method,experiment,exp_full_id,unit,true0_pred0,true0_pred1,true0_karar_yok,true1_pred0,true1_pred1,true1_karar_yok,balanced_accuracy,f1_pos1
+test,A,D06,A-D06,nucleus,250,121,0,136,250,0,0.660761,0.660502
+test,A,D07,A-D07,nucleus,222,149,0,122,264,0,0.641161,0.660826
+test,A,D12,A-D12,frame,17,0,0,0,17,0,1.0,1.0
+test,A,D14,A-D14,frame,17,0,0,0,17,0,1.0,1.0
+test,A,D15,A-D15,nucleus,272,99,0,177,209,0,0.637302,0.602305
+test,A,D16,A-D16,frame,17,0,0,3,14,0,0.911764,0.903226
+test,B,D06,B-D06,nucleus,260,153,0,144,289,0,0.648488,0.660571
+test,B,D07,B-D07,nucleus,223,190,0,132,301,0,0.617551,0.651515
+test,B,D12,B-D12,frame,15,2,0,0,17,0,0.941177,0.944444
+test,B,D14,B-D14,frame,17,0,0,0,17,0,1.0,1.0
+test,B,D15,B-D15,nucleus,271,142,0,183,250,0,0.61677,0.606061
+test,B,D16,B-D16,frame,17,0,0,0,17,0,1.0,1.0

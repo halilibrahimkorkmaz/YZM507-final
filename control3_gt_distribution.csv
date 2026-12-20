@@ -1,0 +1,7 @@
+split,sequence,n_gt_frames,n_total_gt_nuclei,n_matched_A,n_matched_B,n_common_AB
+train,01,4,8,0,8,0
+train,02,11,91,85,88,85
+val,01,8,60,41,58,41
+val,02,7,7,7,7,7
+test,01,11,19,2,16,2
+test,02,1,22,21,21,21
