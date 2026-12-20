@@ -18,4 +18,4 @@ imagecodecs==2026.11.11
 Pillow==12.2.0
 nbformat==5.11.1
 nbconvert==7.17.2
-torch>=2.3.0
+torch==2.14.1

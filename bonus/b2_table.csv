@@ -1,0 +1,5 @@
+subset,method,experiment,n0,n1,n_total,accuracy,balanced_accuracy,f1_pos1
+tum_test_nesneleri,A,A-D07,371,386,757,0.642008,0.641161,0.660826
+ortak_GT_test_alt_kumesi,A,A-D07,2,21,23,0.695652,0.833333,0.8
+tum_test_nesneleri,B,B-D07,413,433,846,0.619385,0.617551,0.651515
+ortak_GT_test_alt_kumesi,B,B-D07,2,21,23,0.695652,0.833333,0.8

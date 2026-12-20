@@ -5,7 +5,8 @@
 - **Üniversite / Ders:** Üsküdar Üniversitesi — Bilgisayar Mühendisliği Yüksek Lisans Programı — `YZM507 Sayısal Görüntü İşleme` (Final Projesi)
 - **Deterministik Rastgelelik Tohumu (`SEED`):** `27009 + 2026 = 29035`
 - **GitHub Depo Bağlantısı:** https://github.com/halilibrahimkorkmaz/YZM507-final
-- **Commit Kimlikleri:** `git log --oneline` çıktısındaki `LOCK: config + test predictions` ve `Final: metrics + report tables` commit'leri (kimlikler Rapor.pdf ilk sayfasında da verilmiştir).
+- **1. Commit Kimliği (`LOCK: config + test predictions`):** `a479acf` (`a479acfb03873cb434f91a2ef94c75a6145bddfa`, `2026-12-20 10:35:21 +0300`)
+- **2. Commit Kimliği (`Final: metrics + report tables`):** `f1a7744` (`f1a7744a064d0abd2848313db93195212cec891a`, `2026-12-20 10:35:32 +0300`)
 - **Veri Seti (Yalnızca Eğitim Arşivi):** `https://data.celltrackingchallenge.net/training-datasets/Fluo-N2DH-GOWT1.zip`
 
 ---
@@ -64,6 +65,27 @@ Her çekirdek için **24 öznitelik** (8 maske-içi birinci derece yoğunluk, 8 
 
 ---
 
-## 5. Git Kaydı Hakkında Dürüst Not
+## 5. `best_model.pth` Teslim Bilgisi
 
-Çalışma yerel ortamda ve Colab'da geliştirilmiş; ilk Colab koşusunda (kuru deneme) test sonuçları kilitten önce görülmüştür (`config.json` → `dry_run_test_seen_before_lock: true`). Dosyalar GitHub'a yüklenirken `LOCK` commit'i test metrikleri yerelde hesaplandıktan sonra atılmıştır; bu nedenle GitHub commit zaman damgası tek başına test sızıntısı olmadığını kanıtlamaz. Kilit şu mekanizmalarla sağlanmıştır: (i) `LOCK.json` içinde `predictions.csv`, `selection_artifacts.json` ve `best_model.pth` SHA-256 özetleri; (ii) `run_stage7(lock_only=False)` tahminleri yeniden üretip özetleri karşılaştırır, uyuşmazlıkta dosyayı ezmeden durur; (iii) kilit öncesi aşamalarda test `GT/ST/TRA` okuma sayacının `0` olduğunun `config.json` içine kaydı (`prelock_test_ref_read_counts`). Colab kuru denemesindeki `predictions.csv` SHA-256 özeti (`047ac278…e8ba`) yerel yeniden üretimle birebir aynıdır.
+- Eğitilen U-Net model ağırlığı (`best_model.pth`, 7.82 MB) `.gitignore` kuralı gereği GitHub deposuna **konmamıştır**.
+- Dosyanın bütünlük özeti (`SHA-256: 7d0062eeb5c0c8a77d2f2550eb0509769fea93f677b5d75b3cfdd87eed56eea9`) `LOCK.json` içinde kayıtlıdır.
+- Model ağırlık dosyası dersin özel teslim ortamında paylaşılır (erişim bağlantısı: `<BAĞLANTI_YAZ>`).
+
+---
+
+## 6. Bonus Deneyleri (`bonus/`)
+
+> **Not:** Aşağıdaki isteğe bağlı bonus deneyleri ana 32 deneyden ve ana 100 puandan **tamamen ayrıdır**; kilitli hiçbir dosya değiştirilmeden `bonus/run_bonus.py` betiğiyle üretilmiş ve yalnızca `bonus/` klasöründe saklanmıştır.
+
+- **B2 — Aynı GT Çekirdeklerinde Karşılaştırma (2 puan):** Test GT/SEG karelerindeki 23 ortak GT çekirdeğinde (`n₀=2`, `n₁=21`) kilitli `A-D07` ve `B-D07` tahminlerinin karşılaştırılması (`bonus/b2_common_nuclei.csv`, `bonus/b2_table.csv`, `bonus/b2_agreement.csv`, `bonus/b2_yorum.md`).
+- **B4 — Tekrarlayan Çekirdek İzleri (2 puan):** Testteki benzersiz TRA izlerinin geliştirme bloğuyla kesişimi (Sekans 01: `%95.65`, Sekans 02: `%65.62`, Toplam: `%78.18`) ve ortak izler çıkarıldıktan sonra kilitli `D07` test performansı (`bonus/b4_track_links.csv`, `bonus/b4_counts.csv`, `bonus/b4_d07_subsets.csv`, `bonus/b4_yorum.md`).
+- **B3 — Arka Planın Ayırt Ediciliği (3 puan):** `dilate(A ∪ B, disk(3))` tersi arka plan üzerinde 8 yoğunluk özelliği (`test` dengeli doğruluk = `0.9412`), tüm kare ortalaması (`1.0000`) ve çekirdek ortalamalarının `D13` (`1.0000`) ile karşılaştırılması (`bonus/b3_frame_features.csv`, `bonus/b3_metrics.csv`, `bonus/b3_yorum.md`).
+- **B1 — Referans Maskelerle Sınıflandırma (3 puan):** **B1 yapılmadı, GT yetersiz; test bölünmesi değiştirilmedi, ST GT gibi kullanılmadı** (ayrıntılı sayısal gerekçe: `bonus/b1_durum.md`).
+
+---
+
+## 7. Bilinen Sınırlılıklar ve Git Kaydı Hakkında Dürüst Not
+
+1. **U-Net Eğitim Eğrisi ve Erken Durdurma:** `training.csv` kaydında görüldüğü üzere U-Net doğrulama (ST) Dice değeri epoch'lar arasında dalgalandığı için (`0.9191 → 0.9437 → 0.8932 → 0.9415 → 0.8846 → 0.9029 → 0.9145`) `patience=5` kuralıyla **7. epoch'ta** durmuştur; seçilen en iyi ağırlık **epoch 2**'ye aittir ve doğrulama ST Dice değeri **`0.9437`** (`0.943699`) düzeyindedir.
+2. **İlk Kuru Deneme ve Commit Zaman Damgaları:** İlk Colab koşusunda test sonuçları kilitten önce ekrana basılmıştır (`config.json` → `dry_run_test_seen_before_lock: true`); sonrasında hiçbir model, parametre veya seçim kuralı değiştirilmemiştir. Ayrıca GitHub'daki `LOCK` (`a479acf`, `2026-12-20 10:35:21 +0300`) ve `Final` (`f1a7744`, `2026-12-20 10:35:32 +0300`) commit'leri yerel hesaplama tamamlandıktan sonra **11 saniye arayla** atılmıştır; dolayısıyla GitHub commit zaman damgası tek başına test sızıntısı olmadığını kanıtlamaz. Kilit bütünlüğü `LOCK.json` SHA-256 özetleri (`predictions.csv`: `047ac278…dfe8ba`, Colab koşusuyla bayt bayt aynı), `run_stage7(lock_only=False)` SHA doğrulaması ve kilit öncesi test `GT/ST/TRA` okuma sayacının `0` kaydıyla sağlanmıştır.
+3. **İşlem Süresi Donanım Eşitsizliği:** Yöntem B (U-Net) tahmin süresi Google Colab **Tesla T4 GPU** üzerinde ölçülmüş tek sabit ortalamadır (`65.9252 ms/kare`), Yöntem A süresi ise **`x86_64` CPU** üzerinde kare başı ölçülmüştür; donanım ve ölçüm biçimi farklı olduğundan iki yöntem arasındaki işlem süresi karşılaştırması adil değildir.

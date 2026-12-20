@@ -1,0 +1,13 @@
+input_type,split,dimension,n0,n1,n_total,accuracy,balanced_accuracy,f1_pos1
+B3_1_tum_kare_ort_yogunluk,val,1,16,16,32,1.0,1.0,1.0
+B3_1_tum_kare_ort_yogunluk,test,1,17,17,34,1.0,1.0,1.0
+B3_2_arka_plan_8_yogunluk,val,8,16,16,32,1.0,1.0,1.0
+B3_2_arka_plan_8_yogunluk,test,8,17,17,34,0.941176,0.941177,0.9375
+B3_3A_cekirdek_ort_yogunluk_A,val,1,16,16,32,1.0,1.0,1.0
+B3_3A_cekirdek_ort_yogunluk_A,test,1,17,17,34,1.0,1.0,1.0
+B3_3B_cekirdek_ort_yogunluk_B,val,1,16,16,32,1.0,1.0,1.0
+B3_3B_cekirdek_ort_yogunluk_B,test,1,17,17,34,1.0,1.0,1.0
+Referans_A-D13_(72_kare_ozelligi),val,72,16,16,32,1.0,1.0,1.0
+Referans_A-D13_(72_kare_ozelligi),test,72,17,17,34,1.0,1.0,1.0
+Referans_B-D13_(72_kare_ozelligi),val,72,16,16,32,1.0,1.0,1.0
+Referans_B-D13_(72_kare_ozelligi),test,72,17,17,34,1.0,1.0,1.0

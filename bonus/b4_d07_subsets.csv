@@ -1,0 +1,5 @@
+method,experiment,subset,n0,n1,n_total,accuracy,balanced_accuracy,precision_pos1,recall_pos1,f1_pos1
+A,A-D07,eslesen_tum_test_nesneleri,340,363,703,0.650071,0.64923,0.656836,0.674931,0.665761
+A,A-D07,ortak_izler_cikarildiktan_sonra,17,39,56,0.875,0.794118,0.847826,1.0,0.917647
+B,B-D07,eslesen_tum_test_nesneleri,385,366,751,0.605859,0.607225,0.584541,0.661202,0.620513
+B,B-D07,ortak_izler_cikarildiktan_sonra,17,42,59,0.881356,0.794118,0.857143,1.0,0.923077

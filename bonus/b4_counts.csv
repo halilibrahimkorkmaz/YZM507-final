@@ -1,0 +1,7 @@
+method,sequence,n_test_frames,n_unique_tra_tracks_test,n_unique_tra_tracks_shared_with_train,pct_test_tracks_seen_in_train,stage0_consistent,total_tra_markers_test,total_pred_objects_test,matched_1to1_pairs,unmatched_tra_markers,unmatched_pred_objects
+A,01,17,23,22,95.65,1,391,371,340,51,31
+A,02,17,32,21,65.62,1,400,386,363,37,23
+A,Toplam,34,55,43,78.18,1,791,757,703,88,54
+B,01,17,23,22,95.65,1,391,413,385,6,28
+B,02,17,32,21,65.62,1,400,433,366,34,67
+B,Toplam,34,55,43,78.18,1,791,846,751,40,95
