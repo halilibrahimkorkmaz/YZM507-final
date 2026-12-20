@@ -1,0 +1,8 @@
+{
+  "locked_at_utc": "2026-12-18T12:08:04.940870+00:00",
+  "predictions_csv_sha256": "047ac278f4bf06c6fc0f7b23b38814d8c8f47bb115c7a56524c0fc5960dfe8ba",
+  "selection_artifacts_json_sha256": "c2225b00ac465009ea302ceb724382b508202cb3f67bf507c59acbd10457255b",
+  "best_model_pth_sha256": "7d0062eeb5c0c8a77d2f2550eb0509769fea93f677b5d75b3cfdd87eed56eea9",
+  "best_model_pth_relpath": "best_model.pth",
+  "prelock_test_ref_read_count": 0
+}

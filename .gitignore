@@ -1,0 +1,28 @@
+# Veri seti, ham görüntüler ve üretilen maske klasörleri
+data/
+masks_*/
+masks_a/
+masks_b/
+unet_output/
+blind_gallery/
+colab_archive/
+
+# Gizli kör tahmin anahtarı, ağırlık dosyaları, arşivler ve TIFF dosyaları
+visual_key.csv
+*.pth
+*.zip
+*.tif
+*.tiff
+
+# Ham mikroskopi pikseli içeren şekiller (yalnızca özel teslim / Rapor.pdf içinde kullanılır, GitHub'a konmaz)
+figures/stage1_method_a_pre_post_train.png
+figures/stage4_ab_pre_post_comparison.png
+figures/stage8_error_gallery.png
+
+# Çıktılı geçici Colab defterleri ve Python önbellekleri
+sonuc-colab-*.ipynb
+v2sonuçtest-*.ipynb
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.pytest_cache/

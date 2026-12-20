@@ -1,0 +1,4 @@
+name,morph_ops,fill_holes,watershed,min_area,min_distance,h_prominence,dist_sigma,raw_before_post_val_mae_A,raw_before_post_val_mae_B,val_mae_A,val_mae_B,val_mean_mae_AB,val_total_tra,tra_covered_before_A,tra_covered_after_A,real_nuclei_lost_by_post_A,tra_covered_before_B,tra_covered_after_B,real_nuclei_lost_by_post_B
+post_vize_ma250_d14,"[['open', 3], ['close', 5]]",True,True,250,14,4.0,3.0,54.4062,12.7188,1.9375,1.0,1.4688,785,738,691,47,745,730,15
+post_ma180_d14,"[['open', 3], ['close', 5]]",True,True,180,14,3.5,2.5,54.4062,12.7188,1.4375,1.1875,1.3125,785,738,693,45,745,730,15
+post_ma150_d12,"[['open', 3], ['close', 3]]",True,True,150,12,3.0,2.0,54.4062,12.7188,2.0938,1.0625,1.5781,785,738,687,51,745,732,13

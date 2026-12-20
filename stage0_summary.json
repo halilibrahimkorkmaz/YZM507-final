@@ -1,0 +1,482 @@
+{
+  "student_name": "Halil İbrahim Korkmaz",
+  "student_no": "264327009",
+  "son_bes": "27009",
+  "seed": 29035,
+  "split_counts": {
+    "train": 98,
+    "test": 34,
+    "val": 32,
+    "buffer": 20
+  },
+  "train_common_intensity_range": {
+    "lo": 0,
+    "hi": 255
+  },
+  "sequence_technical_summary": {
+    "01": {
+      "total_frames": 92,
+      "shape": [
+        1024,
+        1024
+      ],
+      "raw_dtype": "uint8",
+      "gt_files_total": 30,
+      "gt_full_coverage_total": 4,
+      "st_files_total": 92,
+      "tra_files_total": 92
+    },
+    "02": {
+      "total_frames": 92,
+      "shape": [
+        1024,
+        1024
+      ],
+      "raw_dtype": "uint8",
+      "gt_files_total": 20,
+      "gt_full_coverage_total": 0,
+      "st_files_total": 92,
+      "tra_files_total": 92
+    }
+  },
+  "gt_coverage_by_split": [
+    {
+      "sequence": "01",
+      "split": "train",
+      "n_frames": 49,
+      "n_gt_files": 4,
+      "gt_frames": [
+        44,
+        45,
+        46,
+        47
+      ],
+      "n_gt_full_coverage": 0,
+      "full_coverage_frames": [],
+      "partial_gt_frames": [
+        44,
+        45,
+        46,
+        47
+      ],
+      "n_gt_strict_pixel_inside": 0
+    },
+    {
+      "sequence": "01",
+      "split": "val",
+      "n_frames": 16,
+      "n_gt_files": 8,
+      "gt_frames": [
+        27,
+        28,
+        29,
+        31,
+        32,
+        33,
+        34,
+        37
+      ],
+      "n_gt_full_coverage": 2,
+      "full_coverage_frames": [
+        31,
+        33
+      ],
+      "partial_gt_frames": [
+        27,
+        28,
+        29,
+        32,
+        34,
+        37
+      ],
+      "n_gt_strict_pixel_inside": 0
+    },
+    {
+      "sequence": "01",
+      "split": "test",
+      "n_frames": 17,
+      "n_gt_files": 11,
+      "gt_frames": [
+        2,
+        5,
+        6,
+        7,
+        8,
+        10,
+        12,
+        13,
+        14,
+        15,
+        16
+      ],
+      "n_gt_full_coverage": 0,
+      "full_coverage_frames": [],
+      "partial_gt_frames": [
+        2,
+        5,
+        6,
+        7,
+        8,
+        10,
+        12,
+        13,
+        14,
+        15,
+        16
+      ],
+      "n_gt_strict_pixel_inside": 0
+    },
+    {
+      "sequence": "01",
+      "split": "buffer",
+      "n_frames": 10,
+      "n_gt_files": 7,
+      "gt_frames": [
+        17,
+        18,
+        20,
+        21,
+        39,
+        40,
+        41
+      ],
+      "n_gt_full_coverage": 2,
+      "full_coverage_frames": [
+        21,
+        39
+      ],
+      "partial_gt_frames": [
+        17,
+        18,
+        20,
+        40,
+        41
+      ],
+      "n_gt_strict_pixel_inside": 0
+    },
+    {
+      "sequence": "02",
+      "split": "train",
+      "n_frames": 49,
+      "n_gt_files": 11,
+      "gt_frames": [
+        46,
+        47,
+        52,
+        55,
+        60,
+        65,
+        72,
+        76,
+        80,
+        82,
+        91
+      ],
+      "n_gt_full_coverage": 0,
+      "full_coverage_frames": [],
+      "partial_gt_frames": [
+        46,
+        47,
+        52,
+        55,
+        60,
+        65,
+        72,
+        76,
+        80,
+        82,
+        91
+      ],
+      "n_gt_strict_pixel_inside": 0
+    },
+    {
+      "sequence": "02",
+      "split": "val",
+      "n_frames": 16,
+      "n_gt_files": 7,
+      "gt_frames": [
+        22,
+        25,
+        27,
+        28,
+        29,
+        30,
+        35
+      ],
+      "n_gt_full_coverage": 0,
+      "full_coverage_frames": [],
+      "partial_gt_frames": [
+        22,
+        25,
+        27,
+        28,
+        29,
+        30,
+        35
+      ],
+      "n_gt_strict_pixel_inside": 0
+    },
+    {
+      "sequence": "02",
+      "split": "test",
+      "n_frames": 17,
+      "n_gt_files": 1,
+      "gt_frames": [
+        1
+      ],
+      "n_gt_full_coverage": 0,
+      "full_coverage_frames": [],
+      "partial_gt_frames": [
+        1
+      ],
+      "n_gt_strict_pixel_inside": 0
+    },
+    {
+      "sequence": "02",
+      "split": "buffer",
+      "n_frames": 10,
+      "n_gt_files": 1,
+      "gt_frames": [
+        39
+      ],
+      "n_gt_full_coverage": 0,
+      "full_coverage_frames": [],
+      "partial_gt_frames": [
+        39
+      ],
+      "n_gt_strict_pixel_inside": 0
+    }
+  ],
+  "tra_track_overlap": {
+    "01": {
+      "n_unique_tra_train": 27,
+      "n_unique_tra_val": 24,
+      "n_unique_tra_test": 23,
+      "train_val_intersection_count": 24,
+      "train_val_shared_ids": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        8,
+        9,
+        10,
+        15,
+        18,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34
+      ],
+      "val_test_intersection_count": 22,
+      "val_test_shared_ids": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        8,
+        9,
+        10,
+        15,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34
+      ],
+      "train_test_intersection_count": 22,
+      "train_test_shared_ids": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        8,
+        9,
+        10,
+        15,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34
+      ],
+      "pct_test_tracks_seen_in_train": 95.65,
+      "pct_val_tracks_seen_in_train": 100.0
+    },
+    "02": {
+      "n_unique_tra_train": 41,
+      "n_unique_tra_val": 29,
+      "n_unique_tra_test": 32,
+      "train_val_intersection_count": 26,
+      "train_val_shared_ids": [
+        5,
+        9,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        19,
+        20,
+        27,
+        28,
+        29,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        52,
+        55,
+        56,
+        61,
+        62
+      ],
+      "val_test_intersection_count": 22,
+      "val_test_shared_ids": [
+        2,
+        5,
+        9,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        19,
+        20,
+        28,
+        29,
+        31,
+        32,
+        33,
+        34,
+        36,
+        37,
+        38,
+        55,
+        56
+      ],
+      "train_test_intersection_count": 21,
+      "train_test_shared_ids": [
+        5,
+        9,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        19,
+        20,
+        28,
+        29,
+        31,
+        32,
+        33,
+        34,
+        36,
+        37,
+        38,
+        55,
+        56
+      ],
+      "pct_test_tracks_seen_in_train": 65.62,
+      "pct_val_tracks_seen_in_train": 89.66
+    }
+  },
+  "midterm_frame_overlap": {
+    "01": {
+      "midterm_dev": {
+        "train": [
+          48,
+          49,
+          69,
+          75,
+          76,
+          77,
+          90,
+          91
+        ],
+        "val": [
+          34
+        ],
+        "test": [],
+        "buffer": [
+          40
+        ]
+      },
+      "midterm_val": {
+        "train": [
+          60
+        ],
+        "val": [
+          24
+        ],
+        "test": [
+          7,
+          10,
+          11
+        ],
+        "buffer": []
+      }
+    },
+    "02": {
+      "midterm_test": {
+        "train": [
+          44,
+          45,
+          46,
+          47,
+          48,
+          69,
+          70,
+          71,
+          72,
+          73,
+          85,
+          86,
+          87,
+          88,
+          89
+        ],
+        "val": [],
+        "test": [],
+        "buffer": []
+      }
+    }
+  }
+}

@@ -1,0 +1,25 @@
+no,feature_name,group,formula,unit,meaning
+1,int_mean,Birinci derece yoğunluk,μ = (1/N) Σ_{p∈M} I(p),yoğunluk (0–255),Çekirdek içi ortalama floresan parlaklık
+2,int_median,Birinci derece yoğunluk,medyan({I(p) : p∈M}),yoğunluk (0–255),Uç değerlere dayanıklı çekirdek parlaklık merkezi
+3,int_std,Birinci derece yoğunluk,σ = √[(1/N) Σ (I(p)−μ)²] (ddof=0),yoğunluk,Çekirdek içi kromatin parlaklık yayılımı
+4,int_min,Birinci derece yoğunluk,min_{p∈M} I(p),yoğunluk,Çekirdek içindeki en karanlık piksel (nükleol tabanı)
+5,int_max,Birinci derece yoğunluk,max_{p∈M} I(p),yoğunluk,Çekirdek içindeki en parlak kromatin odak değeri
+6,int_skewness,Birinci derece yoğunluk,"SciPy skew(I_M, bias=False)",boyutsuzdur,Yoğunluk dağılımının kuyruk asimetrisi
+7,int_kurtosis,Birinci derece yoğunluk,"SciPy kurtosis(I_M, fisher=True, bias=False)",boyutsuzdur,Normal dağılıma (0) kıyasla sivrilik / kuyruk ağırlığı
+8,int_entropy,Birinci derece yoğunluk,"−Σ_{b: p_b>0} p_b log₂(p_b) (256 kutu, ortak [lo,hi])",bit,Birinci derece yoğunluk düzensizliği / bilgi içeriği
+9,shp_area,Şekil,A = |M| (8-komşuluk),piksel²,Çekirdek izdüşüm büyüklüğü
+10,shp_perimeter,Şekil,P = regionprops.perimeter,piksel,Çekirdek sınır çevresi uzunluğu
+11,shp_circularity,Şekil,4πA / P² (P=0 ise NA),boyutsuzdur (0–1],Tam daireye (1.0) geometrik yakınlık
+12,shp_eccentricity,Şekil,√(1 − (b/a)²) (eşdeğer elips),"boyutsuzdur [0,1)","Çekirdek uzama derecesi (0=daire, →1=eliptik)"
+13,shp_solidity,Şekil,A / A_{convex} (A_{convex}=0 ise NA),boyutsuzdur (0–1],Girinti veya birleşim çentiklerine duyarlı doluluk
+14,shp_major_axis,Şekil,Eşdeğer atalet elipsinin büyük ekseni,piksel,Çekirdeğin ana uzanım boyu
+15,shp_minor_axis,Şekil,Eşdeğer atalet elipsinin küçük ekseni,piksel,Çekirdeğin dik genişliği
+16,shp_axis_ratio,Şekil,axis_major / axis_minor (minor=0 ise NA),boyutsuzdur ≥1,En-boy uzama oranı
+17,tex_contrast,İkinci derece doku (GLCM),"Σ_{i,j} (i−j)² P_{ij} (L=32, d=1, 4 yön ort.)",kuantalanmış düzey²,Komşu çekirdek içi pikseller arasındaki yerel yoğunluk sıçraması
+18,tex_dissimilarity,İkinci derece doku (GLCM),"Σ_{i,j} |i−j| P_{ij}",kuantalanmış düzey,Doğrusal ağırlıklı yerel doku farklılığı
+19,tex_homogeneity,İkinci derece doku (GLCM),"Σ_{i,j} P_{ij} / (1 + (i−j)²)",boyutsuzdur (0–1],Köşegene yakın yumuşak/tekdüze doku geçişleri
+20,tex_energy,İkinci derece doku (GLCM),"√(ASM) = √[Σ_{i,j} P_{ij}²]",boyutsuzdur (0–1],Doku tekdüzeliği ve tekrarlı çift yoğunlaşması
+21,tex_asm,İkinci derece doku (GLCM),"Σ_{i,j} P_{ij}²",boyutsuzdur (0–1],Açısal ikinci moment (düzenlilik ölçüsü)
+22,tex_correlation,İkinci derece doku (GLCM),"Σ_{i,j} (i−μ)(j−μ)P_{ij}/σ² (σ=0 ise NA)","boyutsuzdur [−1,1]",Komşu pikseller arasındaki doğrusal gri düzey bağımlılığı
+23,tex_entropy,İkinci derece doku (GLCM),−Σ_{P_{ij}>0} P_{ij} log₂(P_{ij}),bit,Piksel çifti geçişlerinin karmaşıklığı / düzensizliği
+24,tex_max_prob,İkinci derece doku (GLCM),"max_{i,j} P_{ij}",olasılık (0–1],En baskın gri düzey komşuluk çiftinin sıklığı

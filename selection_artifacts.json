@@ -1,0 +1,1326 @@
+{
+  "nucleus_24": {
+    "A": {
+      "selected_sets": {
+        "top_10": [
+          "tex_homogeneity",
+          "int_skewness",
+          "tex_correlation",
+          "int_kurtosis",
+          "shp_minor_axis",
+          "shp_major_axis",
+          "shp_solidity",
+          "shp_perimeter",
+          "shp_eccentricity",
+          "shp_circularity"
+        ],
+        "top_5": [
+          "tex_homogeneity",
+          "int_skewness",
+          "tex_correlation",
+          "int_kurtosis",
+          "shp_minor_axis"
+        ],
+        "top_3": [
+          "tex_homogeneity",
+          "int_skewness",
+          "tex_correlation"
+        ],
+        "top_1": [
+          "tex_homogeneity"
+        ]
+      },
+      "actual_sizes": {
+        "top_10": 10,
+        "top_5": 5,
+        "top_3": 3,
+        "top_1": 1
+      },
+      "n_usable_features": 23,
+      "n_accepted_non_redundant": 10,
+      "n_deferred": 13,
+      "z_params": {
+        "int_mean": {
+          "median_impute": 17.27656276907181,
+          "mean_ddof0": 23.518783441588553,
+          "std_ddof0": 19.628353773109566,
+          "is_constant": false
+        },
+        "int_median": {
+          "median_impute": 17.0,
+          "mean_ddof0": 23.443762781186095,
+          "std_ddof0": 21.049508466954126,
+          "is_constant": false
+        },
+        "int_std": {
+          "median_impute": 9.353474872119484,
+          "mean_ddof0": 12.200837903950779,
+          "std_ddof0": 9.011551897676219,
+          "is_constant": false
+        },
+        "int_min": {
+          "median_impute": 0.0,
+          "mean_ddof0": 0.0,
+          "std_ddof0": 0.0,
+          "is_constant": true
+        },
+        "int_max": {
+          "median_impute": 61.0,
+          "mean_ddof0": 73.7239263803681,
+          "std_ddof0": 46.45598066110287,
+          "is_constant": false
+        },
+        "int_skewness": {
+          "median_impute": 0.5010759677090071,
+          "mean_ddof0": 0.45648790240643794,
+          "std_ddof0": 0.3842932999073422,
+          "is_constant": false
+        },
+        "int_kurtosis": {
+          "median_impute": 0.1924718402370762,
+          "mean_ddof0": 0.32413914282426576,
+          "std_ddof0": 0.8715861579713194,
+          "is_constant": false
+        },
+        "int_entropy": {
+          "median_impute": 3.7825600383507303,
+          "mean_ddof0": 3.766456418292946,
+          "std_ddof0": 0.8196576585391365,
+          "is_constant": false
+        },
+        "shp_area": {
+          "median_impute": 3060.0,
+          "mean_ddof0": 3162.036400817996,
+          "std_ddof0": 1320.6995100370086,
+          "is_constant": false
+        },
+        "shp_perimeter": {
+          "median_impute": 210.65180361560903,
+          "mean_ddof0": 215.8599361622239,
+          "std_ddof0": 47.850753971538886,
+          "is_constant": false
+        },
+        "shp_circularity": {
+          "median_impute": 0.8761747339591496,
+          "mean_ddof0": 0.8158638334197955,
+          "std_ddof0": 0.1442437748153271,
+          "is_constant": false
+        },
+        "shp_eccentricity": {
+          "median_impute": 0.5404944911923225,
+          "mean_ddof0": 0.5474725907323561,
+          "std_ddof0": 0.14807720869169205,
+          "is_constant": false
+        },
+        "shp_solidity": {
+          "median_impute": 0.9762326169405816,
+          "mean_ddof0": 0.9551109443199216,
+          "std_ddof0": 0.06484112418284678,
+          "is_constant": false
+        },
+        "shp_major_axis": {
+          "median_impute": 68.10228609110204,
+          "mean_ddof0": 68.92035023918189,
+          "std_ddof0": 15.146562432905778,
+          "is_constant": false
+        },
+        "shp_minor_axis": {
+          "median_impute": 57.24272624148384,
+          "mean_ddof0": 56.40505277473885,
+          "std_ddof0": 13.804139648249,
+          "is_constant": false
+        },
+        "shp_axis_ratio": {
+          "median_impute": 1.188569451943847,
+          "mean_ddof0": 1.2634388391723856,
+          "std_ddof0": 0.3005442459207713,
+          "is_constant": false
+        },
+        "tex_contrast": {
+          "median_impute": 1.951252717270134,
+          "mean_ddof0": 3.0913117588679806,
+          "std_ddof0": 3.3080108469952196,
+          "is_constant": false
+        },
+        "tex_dissimilarity": {
+          "median_impute": 1.0288183258760395,
+          "mean_ddof0": 1.1679313723928064,
+          "std_ddof0": 0.633650957297433,
+          "is_constant": false
+        },
+        "tex_homogeneity": {
+          "median_impute": 0.5756475566099589,
+          "mean_ddof0": 0.57207803670552,
+          "std_ddof0": 0.14715173863466477,
+          "is_constant": false
+        },
+        "tex_energy": {
+          "median_impute": 0.257719015683597,
+          "mean_ddof0": 0.30073280373815364,
+          "std_ddof0": 0.17235194152001362,
+          "is_constant": false
+        },
+        "tex_asm": {
+          "median_impute": 0.0664209537857902,
+          "mean_ddof0": 0.12015098252914228,
+          "std_ddof0": 0.14314443113534042,
+          "is_constant": false
+        },
+        "tex_correlation": {
+          "median_impute": 0.2796415307756618,
+          "mean_ddof0": 0.29804661315134506,
+          "std_ddof0": 0.21343239234960212,
+          "is_constant": false
+        },
+        "tex_entropy": {
+          "median_impute": 4.2787834423070255,
+          "mean_ddof0": 4.324905329239746,
+          "std_ddof0": 1.6689288465612344,
+          "is_constant": false
+        },
+        "tex_max_prob": {
+          "median_impute": 0.13151743614901,
+          "mean_ddof0": 0.19168246289348168,
+          "std_ddof0": 0.18313967864460542,
+          "is_constant": false
+        }
+      }
+    },
+    "B": {
+      "selected_sets": {
+        "top_10": [
+          "tex_homogeneity",
+          "int_skewness",
+          "tex_correlation",
+          "int_kurtosis",
+          "shp_circularity",
+          "shp_perimeter",
+          "shp_solidity",
+          "shp_minor_axis",
+          "shp_major_axis",
+          "int_min"
+        ],
+        "top_5": [
+          "tex_homogeneity",
+          "int_skewness",
+          "tex_correlation",
+          "int_kurtosis",
+          "shp_circularity"
+        ],
+        "top_3": [
+          "tex_homogeneity",
+          "int_skewness",
+          "tex_correlation"
+        ],
+        "top_1": [
+          "tex_homogeneity"
+        ]
+      },
+      "actual_sizes": {
+        "top_10": 10,
+        "top_5": 5,
+        "top_3": 3,
+        "top_1": 1
+      },
+      "n_usable_features": 24,
+      "n_accepted_non_redundant": 11,
+      "n_deferred": 13,
+      "z_params": {
+        "int_mean": {
+          "median_impute": 17.16438130637897,
+          "mean_ddof0": 23.671088728168975,
+          "std_ddof0": 20.44311998919789,
+          "is_constant": false
+        },
+        "int_median": {
+          "median_impute": 17.0,
+          "mean_ddof0": 23.37797619047619,
+          "std_ddof0": 21.41140131382473,
+          "is_constant": false
+        },
+        "int_std": {
+          "median_impute": 8.96326739258991,
+          "mean_ddof0": 11.539249624472186,
+          "std_ddof0": 8.3408667472083,
+          "is_constant": false
+        },
+        "int_min": {
+          "median_impute": 0.0,
+          "mean_ddof0": 0.00992063492063492,
+          "std_ddof0": 0.16029732311059433,
+          "is_constant": false
+        },
+        "int_max": {
+          "median_impute": 60.0,
+          "mean_ddof0": 72.3952380952381,
+          "std_ddof0": 46.334216944542675,
+          "is_constant": false
+        },
+        "int_skewness": {
+          "median_impute": 0.5399700935264837,
+          "mean_ddof0": 0.5057862964657008,
+          "std_ddof0": 0.3541197363350461,
+          "is_constant": false
+        },
+        "int_kurtosis": {
+          "median_impute": 0.25740476660027256,
+          "mean_ddof0": 0.4124739936231493,
+          "std_ddof0": 0.8250603156591454,
+          "is_constant": false
+        },
+        "int_entropy": {
+          "median_impute": 3.717180213459947,
+          "mean_ddof0": 3.7037652923328546,
+          "std_ddof0": 0.825081656974782,
+          "is_constant": false
+        },
+        "shp_area": {
+          "median_impute": 3005.0,
+          "mean_ddof0": 3107.964285714286,
+          "std_ddof0": 1248.6501490634741,
+          "is_constant": false
+        },
+        "shp_perimeter": {
+          "median_impute": 207.1162697096763,
+          "mean_ddof0": 208.4793660628176,
+          "std_ddof0": 45.56157596627794,
+          "is_constant": false
+        },
+        "shp_circularity": {
+          "median_impute": 0.8860794887556844,
+          "mean_ddof0": 0.8549631450030082,
+          "std_ddof0": 0.10506237653742642,
+          "is_constant": false
+        },
+        "shp_eccentricity": {
+          "median_impute": 0.5400349587691078,
+          "mean_ddof0": 0.5434142012049339,
+          "std_ddof0": 0.14656494834456332,
+          "is_constant": false
+        },
+        "shp_solidity": {
+          "median_impute": 0.9784227146098614,
+          "mean_ddof0": 0.9668482973404072,
+          "std_ddof0": 0.045135464112519535,
+          "is_constant": false
+        },
+        "shp_major_axis": {
+          "median_impute": 67.71177740432877,
+          "mean_ddof0": 68.12729309218604,
+          "std_ddof0": 14.852763551229534,
+          "is_constant": false
+        },
+        "shp_minor_axis": {
+          "median_impute": 57.35345511614716,
+          "mean_ddof0": 55.94284543108684,
+          "std_ddof0": 13.502086064743414,
+          "is_constant": false
+        },
+        "shp_axis_ratio": {
+          "median_impute": 1.1881528618713006,
+          "mean_ddof0": 1.2562764219253175,
+          "std_ddof0": 0.28804988176296326,
+          "is_constant": false
+        },
+        "tex_contrast": {
+          "median_impute": 1.8894363590802499,
+          "mean_ddof0": 3.0819102653484465,
+          "std_ddof0": 3.3998360359337223,
+          "is_constant": false
+        },
+        "tex_dissimilarity": {
+          "median_impute": 1.016678426258811,
+          "mean_ddof0": 1.1606157074985295,
+          "std_ddof0": 0.6554617266302041,
+          "is_constant": false
+        },
+        "tex_homogeneity": {
+          "median_impute": 0.5755382531575376,
+          "mean_ddof0": 0.5752916818805149,
+          "std_ddof0": 0.15462674033745774,
+          "is_constant": false
+        },
+        "tex_energy": {
+          "median_impute": 0.26221647952788973,
+          "mean_ddof0": 0.3112650969412085,
+          "std_ddof0": 0.18112235413999814,
+          "is_constant": false
+        },
+        "tex_asm": {
+          "median_impute": 0.06875853123693776,
+          "mean_ddof0": 0.12969537196357603,
+          "std_ddof0": 0.1538039650506845,
+          "is_constant": false
+        },
+        "tex_correlation": {
+          "median_impute": 0.2573261027857294,
+          "mean_ddof0": 0.268584077635936,
+          "std_ddof0": 0.18884483748310762,
+          "is_constant": false
+        },
+        "tex_entropy": {
+          "median_impute": 4.247676166363311,
+          "mean_ddof0": 4.25006623007507,
+          "std_ddof0": 1.7006386686689536,
+          "is_constant": false
+        },
+        "tex_max_prob": {
+          "median_impute": 0.13571569941546646,
+          "mean_ddof0": 0.20503487742964763,
+          "std_ddof0": 0.19578632898894047,
+          "is_constant": false
+        }
+      }
+    }
+  },
+  "frame_72": {
+    "A": {
+      "selected_sets": {
+        "top_10": [
+          "tex_homogeneity__mean",
+          "int_median__std",
+          "int_max__mean",
+          "int_median__median",
+          "int_max__median",
+          "int_skewness__mean",
+          "int_entropy__std",
+          "int_kurtosis__median",
+          "shp_area__std",
+          "shp_solidity__median"
+        ],
+        "top_5": [
+          "tex_homogeneity__mean",
+          "int_median__std",
+          "int_max__mean",
+          "int_median__median",
+          "int_max__median"
+        ],
+        "top_3": [
+          "tex_homogeneity__mean",
+          "int_median__std",
+          "int_max__mean"
+        ],
+        "top_1": [
+          "tex_homogeneity__mean"
+        ]
+      },
+      "actual_sizes": {
+        "top_10": 10,
+        "top_5": 5,
+        "top_3": 3,
+        "top_1": 1
+      },
+      "n_usable_features": 69,
+      "n_accepted_non_redundant": 27,
+      "n_deferred": 42,
+      "z_params": {
+        "int_mean__mean": {
+          "median_impute": 23.969290263303037,
+          "mean_ddof0": 25.01266425884037,
+          "std_ddof0": 10.974895069770616,
+          "is_constant": false
+        },
+        "int_mean__std": {
+          "median_impute": 14.70335262974346,
+          "mean_ddof0": 15.505796688298748,
+          "std_ddof0": 7.661160124070844,
+          "is_constant": false
+        },
+        "int_mean__median": {
+          "median_impute": 19.919335727914845,
+          "mean_ddof0": 21.856980117049567,
+          "std_ddof0": 11.31908357387881,
+          "is_constant": false
+        },
+        "int_median__mean": {
+          "median_impute": 24.147727272727273,
+          "mean_ddof0": 25.000736533979786,
+          "std_ddof0": 11.412721226196208,
+          "is_constant": false
+        },
+        "int_median__std": {
+          "median_impute": 16.225545264957287,
+          "mean_ddof0": 16.743167195870218,
+          "std_ddof0": 8.596430532357322,
+          "is_constant": false
+        },
+        "int_median__median": {
+          "median_impute": 20.75,
+          "mean_ddof0": 21.168367346938776,
+          "std_ddof0": 11.281632145441378,
+          "is_constant": false
+        },
+        "int_std__mean": {
+          "median_impute": 12.53791420372857,
+          "mean_ddof0": 12.831051974471688,
+          "std_ddof0": 4.700307226354401,
+          "is_constant": false
+        },
+        "int_std__std": {
+          "median_impute": 7.7324046307921,
+          "mean_ddof0": 7.3387061408517305,
+          "std_ddof0": 3.5193365534011676,
+          "is_constant": false
+        },
+        "int_std__median": {
+          "median_impute": 10.170083390897796,
+          "mean_ddof0": 10.921808402464995,
+          "std_ddof0": 4.549814728447738,
+          "is_constant": false
+        },
+        "int_min__mean": {
+          "median_impute": 0.0,
+          "mean_ddof0": 0.0,
+          "std_ddof0": 0.0,
+          "is_constant": true
+        },
+        "int_min__std": {
+          "median_impute": 0.0,
+          "mean_ddof0": 0.0,
+          "std_ddof0": 0.0,
+          "is_constant": true
+        },
+        "int_min__median": {
+          "median_impute": 0.0,
+          "mean_ddof0": 0.0,
+          "std_ddof0": 0.0,
+          "is_constant": true
+        },
+        "int_max__mean": {
+          "median_impute": 72.75,
+          "mean_ddof0": 77.02057716135145,
+          "std_ddof0": 24.567486768829845,
+          "is_constant": false
+        },
+        "int_max__std": {
+          "median_impute": 39.72412902282993,
+          "mean_ddof0": 39.11498720103079,
+          "std_ddof0": 12.780051530882078,
+          "is_constant": false
+        },
+        "int_max__median": {
+          "median_impute": 64.25,
+          "mean_ddof0": 68.93367346938776,
+          "std_ddof0": 26.172176938292623,
+          "is_constant": false
+        },
+        "int_skewness__mean": {
+          "median_impute": 0.4498479269897653,
+          "mean_ddof0": 0.43399825934235875,
+          "std_ddof0": 0.1661521143577459,
+          "is_constant": false
+        },
+        "int_skewness__std": {
+          "median_impute": 0.33389650553985584,
+          "mean_ddof0": 0.343193420955694,
+          "std_ddof0": 0.06282677034342361,
+          "is_constant": false
+        },
+        "int_skewness__median": {
+          "median_impute": 0.5053952320575047,
+          "mean_ddof0": 0.4854277417433497,
+          "std_ddof0": 0.14457432171867102,
+          "is_constant": false
+        },
+        "int_kurtosis__mean": {
+          "median_impute": 0.31136713308507313,
+          "mean_ddof0": 0.2912079817892891,
+          "std_ddof0": 0.2691677957886096,
+          "is_constant": false
+        },
+        "int_kurtosis__std": {
+          "median_impute": 0.5453955972432636,
+          "mean_ddof0": 0.6950637660810262,
+          "std_ddof0": 0.43754554845951066,
+          "is_constant": false
+        },
+        "int_kurtosis__median": {
+          "median_impute": 0.16390489345654918,
+          "mean_ddof0": 0.17150228362893252,
+          "std_ddof0": 0.22102696922215612,
+          "is_constant": false
+        },
+        "int_entropy__mean": {
+          "median_impute": 3.774725063664329,
+          "mean_ddof0": 3.8170927129062595,
+          "std_ddof0": 0.3716280080979001,
+          "is_constant": false
+        },
+        "int_entropy__std": {
+          "median_impute": 0.749722401109342,
+          "mean_ddof0": 0.7373917264162179,
+          "std_ddof0": 0.09692290969380961,
+          "is_constant": false
+        },
+        "int_entropy__median": {
+          "median_impute": 3.7412338348085523,
+          "mean_ddof0": 3.7436747073168015,
+          "std_ddof0": 0.4857076071386554,
+          "is_constant": false
+        },
+        "shp_area__mean": {
+          "median_impute": 3175.6785714285716,
+          "mean_ddof0": 3165.742821976763,
+          "std_ddof0": 158.01339038660583,
+          "is_constant": false
+        },
+        "shp_area__std": {
+          "median_impute": 1299.2504090557736,
+          "mean_ddof0": 1277.8764230701768,
+          "std_ddof0": 178.15372122774716,
+          "is_constant": false
+        },
+        "shp_area__median": {
+          "median_impute": 3064.25,
+          "mean_ddof0": 3040.4897959183672,
+          "std_ddof0": 88.15495342999203,
+          "is_constant": false
+        },
+        "shp_perimeter__mean": {
+          "median_impute": 216.95590413888135,
+          "mean_ddof0": 216.06721045130564,
+          "std_ddof0": 6.396602114300015,
+          "is_constant": false
+        },
+        "shp_perimeter__std": {
+          "median_impute": 45.68747637637394,
+          "mean_ddof0": 44.519108947319324,
+          "std_ddof0": 12.117178028908295,
+          "is_constant": false
+        },
+        "shp_perimeter__median": {
+          "median_impute": 210.7020561473032,
+          "mean_ddof0": 210.99178119567756,
+          "std_ddof0": 3.346252273990997,
+          "is_constant": false
+        },
+        "shp_circularity__mean": {
+          "median_impute": 0.8161148666345295,
+          "mean_ddof0": 0.8163141627369628,
+          "std_ddof0": 0.01849247740057434,
+          "is_constant": false
+        },
+        "shp_circularity__std": {
+          "median_impute": 0.14053185565197907,
+          "mean_ddof0": 0.1409430569630787,
+          "std_ddof0": 0.03414063502094093,
+          "is_constant": false
+        },
+        "shp_circularity__median": {
+          "median_impute": 0.8766310066828691,
+          "mean_ddof0": 0.8726639915386427,
+          "std_ddof0": 0.020134757729963516,
+          "is_constant": false
+        },
+        "shp_eccentricity__mean": {
+          "median_impute": 0.5449619578187198,
+          "mean_ddof0": 0.5470430191960493,
+          "std_ddof0": 0.016533596225372853,
+          "is_constant": false
+        },
+        "shp_eccentricity__std": {
+          "median_impute": 0.14315992827677845,
+          "mean_ddof0": 0.1447902315492835,
+          "std_ddof0": 0.017707832514298014,
+          "is_constant": false
+        },
+        "shp_eccentricity__median": {
+          "median_impute": 0.5323250811022184,
+          "mean_ddof0": 0.5390185114126753,
+          "std_ddof0": 0.02950930890699488,
+          "is_constant": false
+        },
+        "shp_solidity__mean": {
+          "median_impute": 0.9569808471582932,
+          "mean_ddof0": 0.9551433223814911,
+          "std_ddof0": 0.009852429608834113,
+          "is_constant": false
+        },
+        "shp_solidity__std": {
+          "median_impute": 0.0564124002715454,
+          "mean_ddof0": 0.05903575103250939,
+          "std_ddof0": 0.02795138861141495,
+          "is_constant": false
+        },
+        "shp_solidity__median": {
+          "median_impute": 0.9763973557088788,
+          "mean_ddof0": 0.9760098979351107,
+          "std_ddof0": 0.004065487478537345,
+          "is_constant": false
+        },
+        "shp_major_axis__mean": {
+          "median_impute": 69.24518997110127,
+          "mean_ddof0": 68.99286938355407,
+          "std_ddof0": 2.033644708820379,
+          "is_constant": false
+        },
+        "shp_major_axis__std": {
+          "median_impute": 14.574460905572657,
+          "mean_ddof0": 14.440403419557825,
+          "std_ddof0": 2.87909782652181,
+          "is_constant": false
+        },
+        "shp_major_axis__median": {
+          "median_impute": 67.97113060755963,
+          "mean_ddof0": 67.98957027383226,
+          "std_ddof0": 1.2637487321660985,
+          "is_constant": false
+        },
+        "shp_minor_axis__mean": {
+          "median_impute": 56.81563149713669,
+          "mean_ddof0": 56.50643001940004,
+          "std_ddof0": 1.9548901301032868,
+          "is_constant": false
+        },
+        "shp_minor_axis__std": {
+          "median_impute": 13.241721858638844,
+          "mean_ddof0": 13.235551084585937,
+          "std_ddof0": 2.4809318138595575,
+          "is_constant": false
+        },
+        "shp_minor_axis__median": {
+          "median_impute": 57.89530177929783,
+          "mean_ddof0": 57.63392661072202,
+          "std_ddof0": 1.3175414375196295,
+          "is_constant": false
+        },
+        "shp_axis_ratio__mean": {
+          "median_impute": 1.2407934028808218,
+          "mean_ddof0": 1.2623914224985096,
+          "std_ddof0": 0.04897264027709632,
+          "is_constant": false
+        },
+        "shp_axis_ratio__std": {
+          "median_impute": 0.1748709556394275,
+          "mean_ddof0": 0.25222011842678804,
+          "std_ddof0": 0.15529415208673913,
+          "is_constant": false
+        },
+        "shp_axis_ratio__median": {
+          "median_impute": 1.1812819625131374,
+          "mean_ddof0": 1.1890011875319821,
+          "std_ddof0": 0.02733006229599418,
+          "is_constant": false
+        },
+        "tex_contrast__mean": {
+          "median_impute": 3.1280411279409215,
+          "mean_ddof0": 3.344724697669225,
+          "std_ddof0": 1.8785655365991245,
+          "is_constant": false
+        },
+        "tex_contrast__std": {
+          "median_impute": 2.4389910288789953,
+          "mean_ddof0": 2.48406923231905,
+          "std_ddof0": 1.5238172863975155,
+          "is_constant": false
+        },
+        "tex_contrast__median": {
+          "median_impute": 2.439747306392918,
+          "mean_ddof0": 2.8139114134535577,
+          "std_ddof0": 1.7646594870219001,
+          "is_constant": false
+        },
+        "tex_dissimilarity__mean": {
+          "median_impute": 1.1966465888340632,
+          "mean_ddof0": 1.224597374163329,
+          "std_ddof0": 0.41487028090081857,
+          "is_constant": false
+        },
+        "tex_dissimilarity__std": {
+          "median_impute": 0.4669074060577474,
+          "mean_ddof0": 0.47932441022613836,
+          "std_ddof0": 0.14459389232585101,
+          "is_constant": false
+        },
+        "tex_dissimilarity__median": {
+          "median_impute": 1.1372084042339408,
+          "mean_ddof0": 1.1890255271181294,
+          "std_ddof0": 0.4584879771414503,
+          "is_constant": false
+        },
+        "tex_homogeneity__mean": {
+          "median_impute": 0.5570053993299156,
+          "mean_ddof0": 0.5584167480230084,
+          "std_ddof0": 0.0992589907774404,
+          "is_constant": false
+        },
+        "tex_homogeneity__std": {
+          "median_impute": 0.10611935614596191,
+          "mean_ddof0": 0.10802568397192082,
+          "std_ddof0": 0.009201116785604362,
+          "is_constant": false
+        },
+        "tex_homogeneity__median": {
+          "median_impute": 0.5522512802125692,
+          "mean_ddof0": 0.5508984532695543,
+          "std_ddof0": 0.11591273681340188,
+          "is_constant": false
+        },
+        "tex_energy__mean": {
+          "median_impute": 0.27608652561750974,
+          "mean_ddof0": 0.2874334945013896,
+          "std_ddof0": 0.0960901200905961,
+          "is_constant": false
+        },
+        "tex_energy__std": {
+          "median_impute": 0.11207394607142906,
+          "mean_ddof0": 0.13031289393943757,
+          "std_ddof0": 0.04440957072499836,
+          "is_constant": false
+        },
+        "tex_energy__median": {
+          "median_impute": 0.25704878706470496,
+          "mean_ddof0": 0.26851995241646415,
+          "std_ddof0": 0.10604598056617451,
+          "is_constant": false
+        },
+        "tex_asm__mean": {
+          "median_impute": 0.09347062074844535,
+          "mean_ddof0": 0.11081009872899635,
+          "std_ddof0": 0.06737768132418614,
+          "is_constant": false
+        },
+        "tex_asm__std": {
+          "median_impute": 0.07230264427647225,
+          "mean_ddof0": 0.100610085887428,
+          "std_ddof0": 0.06335505321855142,
+          "is_constant": false
+        },
+        "tex_asm__median": {
+          "median_impute": 0.07114045473393815,
+          "mean_ddof0": 0.08341587300247995,
+          "std_ddof0": 0.05774712101550485,
+          "is_constant": false
+        },
+        "tex_correlation__mean": {
+          "median_impute": 0.30461068945663217,
+          "mean_ddof0": 0.30670425573408483,
+          "std_ddof0": 0.06584805457105136,
+          "is_constant": false
+        },
+        "tex_correlation__std": {
+          "median_impute": 0.2075438388228357,
+          "mean_ddof0": 0.20352934742154874,
+          "std_ddof0": 0.02064522973764892,
+          "is_constant": false
+        },
+        "tex_correlation__median": {
+          "median_impute": 0.2842257867649388,
+          "mean_ddof0": 0.27703077330498255,
+          "std_ddof0": 0.09765962665741403,
+          "is_constant": false
+        },
+        "tex_entropy__mean": {
+          "median_impute": 4.431622155129003,
+          "mean_ddof0": 4.463665882066527,
+          "std_ddof0": 1.010913617599965,
+          "is_constant": false
+        },
+        "tex_entropy__std": {
+          "median_impute": 1.3507391618863138,
+          "mean_ddof0": 1.3363633553371985,
+          "std_ddof0": 0.08591793192231285,
+          "is_constant": false
+        },
+        "tex_entropy__median": {
+          "median_impute": 4.409027674661111,
+          "mean_ddof0": 4.44648258095475,
+          "std_ddof0": 1.2396619939387394,
+          "is_constant": false
+        },
+        "tex_max_prob__mean": {
+          "median_impute": 0.1580211288962671,
+          "mean_ddof0": 0.17893355679237763,
+          "std_ddof0": 0.09200535230672337,
+          "is_constant": false
+        },
+        "tex_max_prob__std": {
+          "median_impute": 0.1040284099226534,
+          "mean_ddof0": 0.1296518428377942,
+          "std_ddof0": 0.07457004294875767,
+          "is_constant": false
+        },
+        "tex_max_prob__median": {
+          "median_impute": 0.13203746108731296,
+          "mean_ddof0": 0.1420754074424396,
+          "std_ddof0": 0.07650028844335009,
+          "is_constant": false
+        }
+      }
+    },
+    "B": {
+      "selected_sets": {
+        "top_10": [
+          "int_median__std",
+          "tex_homogeneity__mean",
+          "int_median__median",
+          "int_skewness__mean",
+          "int_max__std",
+          "int_entropy__std",
+          "tex_correlation__mean",
+          "int_skewness__median",
+          "tex_correlation__median",
+          "tex_asm__std"
+        ],
+        "top_5": [
+          "int_median__std",
+          "tex_homogeneity__mean",
+          "int_median__median",
+          "int_skewness__mean",
+          "int_max__std"
+        ],
+        "top_3": [
+          "int_median__std",
+          "tex_homogeneity__mean",
+          "int_median__median"
+        ],
+        "top_1": [
+          "int_median__std"
+        ]
+      },
+      "actual_sizes": {
+        "top_10": 10,
+        "top_5": 5,
+        "top_3": 3,
+        "top_1": 1
+      },
+      "n_usable_features": 71,
+      "n_accepted_non_redundant": 31,
+      "n_deferred": 40,
+      "z_params": {
+        "int_mean__mean": {
+          "median_impute": 22.43710896920984,
+          "mean_ddof0": 24.855896171628437,
+          "std_ddof0": 10.221989432526486,
+          "is_constant": false
+        },
+        "int_mean__std": {
+          "median_impute": 16.24702861058941,
+          "mean_ddof0": 16.78156376248742,
+          "std_ddof0": 8.023121784537,
+          "is_constant": false
+        },
+        "int_mean__median": {
+          "median_impute": 18.258478913388863,
+          "mean_ddof0": 20.885190692988683,
+          "std_ddof0": 10.130757329581328,
+          "is_constant": false
+        },
+        "int_median__mean": {
+          "median_impute": 22.263736263736263,
+          "mean_ddof0": 24.60563764768399,
+          "std_ddof0": 10.575149712908079,
+          "is_constant": false
+        },
+        "int_median__std": {
+          "median_impute": 16.85504244915191,
+          "mean_ddof0": 17.539889792283763,
+          "std_ddof0": 8.711769857514676,
+          "is_constant": false
+        },
+        "int_median__median": {
+          "median_impute": 18.0,
+          "mean_ddof0": 20.158163265306122,
+          "std_ddof0": 9.850825340635767,
+          "is_constant": false
+        },
+        "int_std__mean": {
+          "median_impute": 11.466736719341196,
+          "mean_ddof0": 12.024911831207751,
+          "std_ddof0": 4.230876111086577,
+          "is_constant": false
+        },
+        "int_std__std": {
+          "median_impute": 7.636374630983443,
+          "mean_ddof0": 6.774949235135956,
+          "std_ddof0": 3.318099987729063,
+          "is_constant": false
+        },
+        "int_std__median": {
+          "median_impute": 9.432743806895456,
+          "mean_ddof0": 10.21213904723396,
+          "std_ddof0": 3.8842271952893537,
+          "is_constant": false
+        },
+        "int_min__mean": {
+          "median_impute": 0.0,
+          "mean_ddof0": 0.009982902267228335,
+          "std_ddof0": 0.036291811239881996,
+          "is_constant": false
+        },
+        "int_min__std": {
+          "median_impute": 0.0,
+          "mean_ddof0": 0.045513383289128836,
+          "std_ddof0": 0.15160437602535337,
+          "is_constant": false
+        },
+        "int_min__median": {
+          "median_impute": 0.0,
+          "mean_ddof0": 0.0,
+          "std_ddof0": 0.0,
+          "is_constant": true
+        },
+        "int_max__mean": {
+          "median_impute": 69.40666666666667,
+          "mean_ddof0": 75.04037445113659,
+          "std_ddof0": 22.828117868761286,
+          "is_constant": false
+        },
+        "int_max__std": {
+          "median_impute": 41.01028217836362,
+          "mean_ddof0": 39.70134827114562,
+          "std_ddof0": 13.222746820031798,
+          "is_constant": false
+        },
+        "int_max__median": {
+          "median_impute": 61.5,
+          "mean_ddof0": 67.09693877551021,
+          "std_ddof0": 24.550827967590234,
+          "is_constant": false
+        },
+        "int_skewness__mean": {
+          "median_impute": 0.5069278593268929,
+          "mean_ddof0": 0.48878275126463305,
+          "std_ddof0": 0.14786710248708476,
+          "is_constant": false
+        },
+        "int_skewness__std": {
+          "median_impute": 0.3389019205470979,
+          "mean_ddof0": 0.3204067568527963,
+          "std_ddof0": 0.06834620564297286,
+          "is_constant": false
+        },
+        "int_skewness__median": {
+          "median_impute": 0.5349952097284545,
+          "mean_ddof0": 0.5114261806611018,
+          "std_ddof0": 0.12721135786555868,
+          "is_constant": false
+        },
+        "int_kurtosis__mean": {
+          "median_impute": 0.4257153878824619,
+          "mean_ddof0": 0.3857865270663541,
+          "std_ddof0": 0.2590415442374191,
+          "is_constant": false
+        },
+        "int_kurtosis__std": {
+          "median_impute": 0.5700106533422793,
+          "mean_ddof0": 0.67656244210291,
+          "std_ddof0": 0.39800367878511606,
+          "is_constant": false
+        },
+        "int_kurtosis__median": {
+          "median_impute": 0.2307661796122393,
+          "mean_ddof0": 0.23993806716732335,
+          "std_ddof0": 0.2211163673620198,
+          "is_constant": false
+        },
+        "int_entropy__mean": {
+          "median_impute": 3.637200435071575,
+          "mean_ddof0": 3.7427282246617497,
+          "std_ddof0": 0.33267273655409463,
+          "is_constant": false
+        },
+        "int_entropy__std": {
+          "median_impute": 0.7901989653483336,
+          "mean_ddof0": 0.758108468280282,
+          "std_ddof0": 0.13446254950777015,
+          "is_constant": false
+        },
+        "int_entropy__median": {
+          "median_impute": 3.65772103080294,
+          "mean_ddof0": 3.6803312507010277,
+          "std_ddof0": 0.4295801868405709,
+          "is_constant": false
+        },
+        "shp_area__mean": {
+          "median_impute": 3146.782608695652,
+          "mean_ddof0": 3117.178607912245,
+          "std_ddof0": 151.32969802638635,
+          "is_constant": false
+        },
+        "shp_area__std": {
+          "median_impute": 1232.234425348595,
+          "mean_ddof0": 1199.225829891843,
+          "std_ddof0": 208.43236229929573,
+          "is_constant": false
+        },
+        "shp_area__median": {
+          "median_impute": 3001.75,
+          "mean_ddof0": 2984.25,
+          "std_ddof0": 91.38699529015749,
+          "is_constant": false
+        },
+        "shp_perimeter__mean": {
+          "median_impute": 209.63118568457122,
+          "mean_ddof0": 209.20844303398906,
+          "std_ddof0": 8.17399753904459,
+          "is_constant": false
+        },
+        "shp_perimeter__std": {
+          "median_impute": 42.93631449414507,
+          "mean_ddof0": 42.3168365708824,
+          "std_ddof0": 11.135193993046357,
+          "is_constant": false
+        },
+        "shp_perimeter__median": {
+          "median_impute": 207.2878425849301,
+          "mean_ddof0": 206.37560375633586,
+          "std_ddof0": 3.6804779121584947,
+          "is_constant": false
+        },
+        "shp_circularity__mean": {
+          "median_impute": 0.8550596865543849,
+          "mean_ddof0": 0.8537542671169565,
+          "std_ddof0": 0.017390832329094885,
+          "is_constant": false
+        },
+        "shp_circularity__std": {
+          "median_impute": 0.10324652951881325,
+          "mean_ddof0": 0.09867920700196933,
+          "std_ddof0": 0.0418100340578638,
+          "is_constant": false
+        },
+        "shp_circularity__median": {
+          "median_impute": 0.8869448229320124,
+          "mean_ddof0": 0.8853851304001439,
+          "std_ddof0": 0.007480736842895083,
+          "is_constant": false
+        },
+        "shp_eccentricity__mean": {
+          "median_impute": 0.539359580350391,
+          "mean_ddof0": 0.5428017471931359,
+          "std_ddof0": 0.01619856596374364,
+          "is_constant": false
+        },
+        "shp_eccentricity__std": {
+          "median_impute": 0.14219712487292613,
+          "mean_ddof0": 0.14391724540769046,
+          "std_ddof0": 0.015307829718529354,
+          "is_constant": false
+        },
+        "shp_eccentricity__median": {
+          "median_impute": 0.5286606767106949,
+          "mean_ddof0": 0.539036605212274,
+          "std_ddof0": 0.029938289905876363,
+          "is_constant": false
+        },
+        "shp_solidity__mean": {
+          "median_impute": 0.9675418141579071,
+          "mean_ddof0": 0.9664534421395481,
+          "std_ddof0": 0.007419797750311005,
+          "is_constant": false
+        },
+        "shp_solidity__std": {
+          "median_impute": 0.0378906500523363,
+          "mean_ddof0": 0.04004159971817754,
+          "std_ddof0": 0.02277854942250605,
+          "is_constant": false
+        },
+        "shp_solidity__median": {
+          "median_impute": 0.9785830064846632,
+          "mean_ddof0": 0.9782917921804231,
+          "std_ddof0": 0.0015120610059154369,
+          "is_constant": false
+        },
+        "shp_major_axis__mean": {
+          "median_impute": 68.47582591151308,
+          "mean_ddof0": 68.28008812075345,
+          "std_ddof0": 2.155598058684948,
+          "is_constant": false
+        },
+        "shp_major_axis__std": {
+          "median_impute": 14.399698983755819,
+          "mean_ddof0": 13.994970434022076,
+          "std_ddof0": 3.3086266299529674,
+          "is_constant": false
+        },
+        "shp_major_axis__median": {
+          "median_impute": 67.68287899982806,
+          "mean_ddof0": 67.60909395926633,
+          "std_ddof0": 1.0048393423314639,
+          "is_constant": false
+        },
+        "shp_minor_axis__mean": {
+          "median_impute": 56.59635349359743,
+          "mean_ddof0": 56.108420937706825,
+          "std_ddof0": 2.1513016987891156,
+          "is_constant": false
+        },
+        "shp_minor_axis__std": {
+          "median_impute": 13.029476456374102,
+          "mean_ddof0": 12.737413165525192,
+          "std_ddof0": 3.0045960671434693,
+          "is_constant": false
+        },
+        "shp_minor_axis__median": {
+          "median_impute": 57.46968827174326,
+          "mean_ddof0": 57.218240787973166,
+          "std_ddof0": 1.4315583872601951,
+          "is_constant": false
+        },
+        "shp_axis_ratio__mean": {
+          "median_impute": 1.2324578582210677,
+          "mean_ddof0": 1.2549332450290576,
+          "std_ddof0": 0.044975805595914235,
+          "is_constant": false
+        },
+        "shp_axis_ratio__std": {
+          "median_impute": 0.17876264646714102,
+          "mean_ddof0": 0.24396903189192842,
+          "std_ddof0": 0.1433445961797703,
+          "is_constant": false
+        },
+        "shp_axis_ratio__median": {
+          "median_impute": 1.1780921082396478,
+          "mean_ddof0": 1.189045801470494,
+          "std_ddof0": 0.027770081201675328,
+          "is_constant": false
+        },
+        "tex_contrast__mean": {
+          "median_impute": 3.0198823188405535,
+          "mean_ddof0": 3.28377954962289,
+          "std_ddof0": 1.7569289049393155,
+          "is_constant": false
+        },
+        "tex_contrast__std": {
+          "median_impute": 3.157243109848533,
+          "mean_ddof0": 2.6502054781715416,
+          "std_ddof0": 1.5581323998012353,
+          "is_constant": false
+        },
+        "tex_contrast__median": {
+          "median_impute": 2.1980985435310103,
+          "mean_ddof0": 2.6208777777457652,
+          "std_ddof0": 1.5581070561284553,
+          "is_constant": false
+        },
+        "tex_dissimilarity__mean": {
+          "median_impute": 1.1332997345414784,
+          "mean_ddof0": 1.2045727925043586,
+          "std_ddof0": 0.37790149385724925,
+          "is_constant": false
+        },
+        "tex_dissimilarity__std": {
+          "median_impute": 0.5739626088192686,
+          "mean_ddof0": 0.5315504611405825,
+          "std_ddof0": 0.15780309014233693,
+          "is_constant": false
+        },
+        "tex_dissimilarity__median": {
+          "median_impute": 1.0823830334209588,
+          "mean_ddof0": 1.1532742347309737,
+          "std_ddof0": 0.4142639018146082,
+          "is_constant": false
+        },
+        "tex_homogeneity__mean": {
+          "median_impute": 0.5838305622809862,
+          "mean_ddof0": 0.5649825966683123,
+          "std_ddof0": 0.08785795386360461,
+          "is_constant": false
+        },
+        "tex_homogeneity__std": {
+          "median_impute": 0.12656882550204104,
+          "mean_ddof0": 0.12715809714323645,
+          "std_ddof0": 0.010386315231155793,
+          "is_constant": false
+        },
+        "tex_homogeneity__median": {
+          "median_impute": 0.5640797505270279,
+          "mean_ddof0": 0.5561070366488142,
+          "std_ddof0": 0.10703829795112109,
+          "is_constant": false
+        },
+        "tex_energy__mean": {
+          "median_impute": 0.3195656916722681,
+          "mean_ddof0": 0.3010891091225594,
+          "std_ddof0": 0.08585067712997949,
+          "is_constant": false
+        },
+        "tex_energy__std": {
+          "median_impute": 0.16257859820304105,
+          "mean_ddof0": 0.15248913756398244,
+          "std_ddof0": 0.03403087785268199,
+          "is_constant": false
+        },
+        "tex_energy__median": {
+          "median_impute": 0.27165882522302676,
+          "mean_ddof0": 0.2712562229689003,
+          "std_ddof0": 0.0974597639276791,
+          "is_constant": false
+        },
+        "tex_asm__mean": {
+          "median_impute": 0.1329144103978438,
+          "mean_ddof0": 0.12243990076164088,
+          "std_ddof0": 0.060885640484475055,
+          "is_constant": false
+        },
+        "tex_asm__std": {
+          "median_impute": 0.1335936598360961,
+          "mean_ddof0": 0.12537680497008313,
+          "std_ddof0": 0.052600895920287376,
+          "is_constant": false
+        },
+        "tex_asm__median": {
+          "median_impute": 0.0770701217817147,
+          "mean_ddof0": 0.08315091239684025,
+          "std_ddof0": 0.053591411971425466,
+          "is_constant": false
+        },
+        "tex_correlation__mean": {
+          "median_impute": 0.2619382746608796,
+          "mean_ddof0": 0.2762135510468954,
+          "std_ddof0": 0.067140283466382,
+          "is_constant": false
+        },
+        "tex_correlation__std": {
+          "median_impute": 0.18604589127719195,
+          "mean_ddof0": 0.1767193855785995,
+          "std_ddof0": 0.02800630329471687,
+          "is_constant": false
+        },
+        "tex_correlation__median": {
+          "median_impute": 0.2291818345805774,
+          "mean_ddof0": 0.25396536472635545,
+          "std_ddof0": 0.08636438596761097,
+          "is_constant": false
+        },
+        "tex_entropy__mean": {
+          "median_impute": 4.1386403159187175,
+          "mean_ddof0": 4.3570702898057245,
+          "std_ddof0": 0.912501704722888,
+          "is_constant": false
+        },
+        "tex_entropy__std": {
+          "median_impute": 1.4539922278550543,
+          "mean_ddof0": 1.4433743944841113,
+          "std_ddof0": 0.14429590616523696,
+          "is_constant": false
+        },
+        "tex_entropy__median": {
+          "median_impute": 4.244964626978346,
+          "mean_ddof0": 4.3520573433961385,
+          "std_ddof0": 1.130487171440834,
+          "is_constant": false
+        },
+        "tex_max_prob__mean": {
+          "median_impute": 0.2105632014575351,
+          "mean_ddof0": 0.1954433688959637,
+          "std_ddof0": 0.08047243219037495,
+          "is_constant": false
+        },
+        "tex_max_prob__std": {
+          "median_impute": 0.18204830813687906,
+          "mean_ddof0": 0.16380430143238162,
+          "std_ddof0": 0.05537660524299467,
+          "is_constant": false
+        },
+        "tex_max_prob__median": {
+          "median_impute": 0.15029667486073925,
+          "mean_ddof0": 0.14318126526235206,
+          "std_ddof0": 0.06888326842657898,
+          "is_constant": false
+        }
+      }
+    }
+  }
+}

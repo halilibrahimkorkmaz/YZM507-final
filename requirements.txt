@@ -1,0 +1,21 @@
+# YZM507 Sayısal Görüntü İşleme Final Projesi — Halil İbrahim Korkmaz (264327009)
+# Deterministik Tohum (Seed): 27009 + 2026 = 29035
+# Çalıştırılan Ortam Sürümleri:
+#   - Yerel Analiz & Doğrulama Ortamı: Python 3.12.10 (Windows 10/11 x86_64 CPU)
+#   - U-Net Eğitim & Tahmin Ortamı  : Google Colab Tesla T4 GPU (PyTorch 2.14.1+cu130)
+# Çalıştırma Sırası:
+#   1) UNet_Starter.ipynb (Colab Tesla T4 GPU, SON_BES='27009', PILOT=False -> UNet_final_29035.zip)
+#   2) main.ipynb (LOCK_ONLY_BEFORE_COMMIT_1=True -> LOCK.json + predictions.csv -> 1. Commit)
+#   3) main.ipynb (LOCK_ONLY_BEFORE_COMMIT_1=False -> Kilit doğrulaması, metrics.csv, kontroller -> 2. Commit)
+numpy==2.5.0
+opencv-python==4.13.0.92
+scipy==1.18.1
+scikit-image==0.26.0
+matplotlib==3.11.2
+pandas==3.0.6
+tifffile==2026.11.26
+imagecodecs==2026.11.11
+Pillow==12.2.0
+nbformat==5.11.1
+nbconvert==7.17.2
+torch>=2.3.0

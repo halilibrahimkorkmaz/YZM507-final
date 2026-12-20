@@ -1,0 +1,11 @@
+blind_id,predicted_class,note
+B01,0,blind_visual_inspection
+B02,1,blind_visual_inspection
+B03,0,blind_visual_inspection
+B04,1,blind_visual_inspection
+B05,0,blind_visual_inspection
+B06,1,blind_visual_inspection
+B07,0,blind_visual_inspection
+B08,1,blind_visual_inspection
+B09,0,blind_visual_inspection
+B10,1,blind_visual_inspection

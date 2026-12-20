@@ -1,0 +1,1086 @@
+{
+  "student": {
+    "name": "Halil İbrahim Korkmaz",
+    "student_no": "264327009",
+    "son_bes": "27009",
+    "seed": 29035,
+    "midterm_repo": "https://github.com/halilibrahimkorkmaz/YZM507"
+  },
+  "dataset": {
+    "name": "Fluo-N2DH-GOWT1 (training archive only)",
+    "official_url": "https://data.celltrackingchallenge.net/training-datasets/Fluo-N2DH-GOWT1.zip",
+    "class_mapping": {
+      "01": 0,
+      "02": 1
+    },
+    "positive_class": 1,
+    "splits": {
+      "test": [
+        0,
+        16
+      ],
+      "buffer_1": [
+        17,
+        21
+      ],
+      "val": [
+        22,
+        37
+      ],
+      "buffer_2": [
+        38,
+        42
+      ],
+      "train": [
+        43,
+        91
+      ]
+    },
+    "frame_counts": {
+      "train": 98,
+      "test": 34,
+      "val": 32,
+      "buffer": 20
+    },
+    "train_common_intensity_range": {
+      "lo": 0,
+      "hi": 255
+    }
+  },
+  "method_a": {
+    "source_repo": "https://github.com/halilibrahimkorkmaz/YZM507",
+    "pipeline_name": "Pipeline_D",
+    "filter": "gaussian_5x5",
+    "gaussian_ksize": [
+      5,
+      5
+    ],
+    "gaussian_sigma": 1.2,
+    "filter_first": true,
+    "intensity": "log_p99.9",
+    "log_percentile": 99.9,
+    "segmentation": "global_otsu",
+    "structuring_element_shape": "ellipse",
+    "morph_ops": [
+      [
+        "open",
+        3
+      ],
+      [
+        "close",
+        5
+      ]
+    ],
+    "fill_holes": true,
+    "watershed": true,
+    "dist_sigma": 3.0,
+    "min_distance": 14,
+    "h_prominence": 4.0,
+    "min_area": 250,
+    "connectivity": 8,
+    "modified_from_midterm": true,
+    "applied_common_postproc": {
+      "name": "post_ma180_d14",
+      "morph_ops": [
+        [
+          "open",
+          3
+        ],
+        [
+          "close",
+          5
+        ]
+      ],
+      "fill_holes": true,
+      "watershed": true,
+      "min_area": 180,
+      "min_distance": 14,
+      "h_prominence": 3.5,
+      "dist_sigma": 2.5,
+      "raw_before_post_val_mae_A": 54.4062,
+      "raw_before_post_val_mae_B": 12.7188,
+      "val_mae_A": 1.4375,
+      "val_mae_B": 1.1875,
+      "val_mean_mae_AB": 1.3125,
+      "val_total_tra": 785,
+      "tra_covered_before_A": 738,
+      "tra_covered_after_A": 693,
+      "real_nuclei_lost_by_post_A": 45,
+      "tra_covered_before_B": 745,
+      "tra_covered_after_B": 730,
+      "real_nuclei_lost_by_post_B": 15
+    },
+    "modification_justification": "Aşama 4 adil karşılaştırma kuralı uyarınca Yöntem A ve B için val kümesinde en düşük ortalama TRA MAE değerini veren ortak son işlem çerçevesi seçilmiş; eski (post_vize_ma250_d14) ve yeni ayar aynı 32 val karesinde postproc_val_comparison.csv içinde karşılaştırılmıştır."
+  },
+  "method_b_unet_spec": {
+    "architecture": "2D U-Net, 1-channel input, 4 encoder/decoder levels [16, 32, 64, 128], bottleneck 256",
+    "patch_size": 256,
+    "stride": 256,
+    "patches_per_frame": 16,
+    "target_reference": "ST/SEG > 0",
+    "optimizer": "Adam",
+    "lr": 0.001,
+    "batch_size": 8,
+    "loss": "BCEWithLogitsLoss + SoftDiceLoss",
+    "max_epochs": 30,
+    "early_stopping_patience": 5,
+    "foreground_prob_threshold": 0.5,
+    "pretrained_weights": false
+  },
+  "object_and_border_rule": {
+    "description": "Birleşmiş tam karede (1024x1024) 8-komşuluklu bağlı bileşen ve son işlem sonrası alanı >= min_area olan tüm nesneler (görüntü kenarına değen çekirdekler dahil, çünkü TRA ve ST/GT referansları kenara değen çekirdekleri de içerir) korunur; touches_border bayrağı nesne kaydına eklenir. Küçük ekseni (axis_minor_length) 0 olan dejenere nesnelerde eksen oranı 'NA' olarak kaydedilir ve Aşama 6'da yalnızca train medyanı ile doldurulur. Bu tek kural A ve B yöntemlerinin her ikisine de özdeş uygulanır.",
+    "keep_border_touching_objects": true,
+    "connectivity": 8,
+    "zero_division_policy": "record_NA_then_impute_with_train_median"
+  },
+  "feature_measurement_rules": {
+    "first_order_pixel_source": "raw float64 pixels strictly inside nucleus mask",
+    "std_ddof_features_and_zscore": 0,
+    "std_ddof_fisher_and_cohen_d": 1,
+    "skew_bias": false,
+    "kurtosis_fisher": true,
+    "kurtosis_bias": false,
+    "entropy_bins": 256,
+    "entropy_range": [
+      0,
+      255
+    ],
+    "entropy_log_base": 2,
+    "shape_perimeter": "skimage.measure.regionprops.perimeter",
+    "glcm_levels_main": 32,
+    "glcm_distance_main": 1,
+    "glcm_angles_deg": [
+      0,
+      45,
+      90,
+      135
+    ],
+    "glcm_pair_policy": "both endpoints strictly inside nucleus mask, symmetric, sum=1",
+    "glcm_grid_experiment": {
+      "levels": [
+        16,
+        32
+      ],
+      "distances": [
+        1,
+        2
+      ]
+    },
+    "spearman_redundancy_threshold": 0.9,
+    "fisher_epsilon": 1e-12
+  },
+  "environment": {
+    "local_python": "3.12.10",
+    "local_platform": "Windows-11-10.0.26200-SP0",
+    "numpy": "2.5.0",
+    "opencv": "4.13.0",
+    "scipy": "1.18.1",
+    "scikit_image": "0.26.0",
+    "pandas": "3.0.6",
+    "tifffile": "2026.11.26",
+    "local_cpu": "Intel64 Family 6 Model 170 Stepping 4, GenuineIntel"
+  },
+  "stage2_blind_visual_test": {
+    "seed": 29035,
+    "n_val_per_sequence": 5,
+    "total_blind_frames": 10,
+    "train_reference_frames": {
+      "01": 77,
+      "02": 73
+    },
+    "fixed_display_hi_linear": 255.0,
+    "fixed_display_hi_gamma": 105.0,
+    "display_gamma": 0.5
+  },
+  "dry_run_test_seen_before_lock": true,
+  "dry_run_protocol_note": "İlk Colab kuru denemesinde (sonuc-colab-main.ipynb) test metrikleri kilitten önce ekrana basılmıştır; bu koşudan sonra hiçbir model mimarisi, hiperparametre, aday ızgarası veya seçim kuralı değiştirilmemiş, yalnızca protokol/kilit/ölçüm ve raporlama yamaları yapılmıştır.",
+  "midterm_leakage_note": "Vize projesinde Yöntem A (Pipeline_D) seçimi için kullanılan Sekans 01 doğrulama karelerinden t007, t010 ve t011, final projesinin ortak zaman bölünmesinde test bloğuna (000–016) düşmektedir; Yöntem A parametreleri vizeden sabit taşındığı için bu örtüşme Yöntem A açısından olası seçim sızıntısı olarak Sınırlılıklar bölümünde raporlanır.",
+  "confound_limitation_note": "Kare düzeyi %100 sınıflandırma sonuçları yalnızca çekirdek morfolojisini değil, iki ayrı mikroskop kaydı (Sekans 01 vs Sekans 02) arasındaki küresel parlaklık, arka plan ve görüntüleme koşulu farklarını da yansıtabilir; Kontrol 2'de D07 başarısının ham görüntüden kare bazlı min-max ve CLAHE normalizasyonuna geçildiğinde belirgin biçimde düşmesi bunun doğrudan kanıtıdır.",
+  "visual_predictions_sha256": "323d1ec261a29292bfc4365bd8f8fae53539991d19b7a3e15e5a74741d60123c",
+  "visual_predictions_verified_rows": 10,
+  "method_b_training_record": {
+    "seed": 29035,
+    "pilot": false,
+    "train": [
+      [
+        "01",
+        43
+      ],
+      [
+        "01",
+        44
+      ],
+      [
+        "01",
+        45
+      ],
+      [
+        "01",
+        46
+      ],
+      [
+        "01",
+        47
+      ],
+      [
+        "01",
+        48
+      ],
+      [
+        "01",
+        49
+      ],
+      [
+        "01",
+        50
+      ],
+      [
+        "01",
+        51
+      ],
+      [
+        "01",
+        52
+      ],
+      [
+        "01",
+        53
+      ],
+      [
+        "01",
+        54
+      ],
+      [
+        "01",
+        55
+      ],
+      [
+        "01",
+        56
+      ],
+      [
+        "01",
+        57
+      ],
+      [
+        "01",
+        58
+      ],
+      [
+        "01",
+        59
+      ],
+      [
+        "01",
+        60
+      ],
+      [
+        "01",
+        61
+      ],
+      [
+        "01",
+        62
+      ],
+      [
+        "01",
+        63
+      ],
+      [
+        "01",
+        64
+      ],
+      [
+        "01",
+        65
+      ],
+      [
+        "01",
+        66
+      ],
+      [
+        "01",
+        67
+      ],
+      [
+        "01",
+        68
+      ],
+      [
+        "01",
+        69
+      ],
+      [
+        "01",
+        70
+      ],
+      [
+        "01",
+        71
+      ],
+      [
+        "01",
+        72
+      ],
+      [
+        "01",
+        73
+      ],
+      [
+        "01",
+        74
+      ],
+      [
+        "01",
+        75
+      ],
+      [
+        "01",
+        76
+      ],
+      [
+        "01",
+        77
+      ],
+      [
+        "01",
+        78
+      ],
+      [
+        "01",
+        79
+      ],
+      [
+        "01",
+        80
+      ],
+      [
+        "01",
+        81
+      ],
+      [
+        "01",
+        82
+      ],
+      [
+        "01",
+        83
+      ],
+      [
+        "01",
+        84
+      ],
+      [
+        "01",
+        85
+      ],
+      [
+        "01",
+        86
+      ],
+      [
+        "01",
+        87
+      ],
+      [
+        "01",
+        88
+      ],
+      [
+        "01",
+        89
+      ],
+      [
+        "01",
+        90
+      ],
+      [
+        "01",
+        91
+      ],
+      [
+        "02",
+        43
+      ],
+      [
+        "02",
+        44
+      ],
+      [
+        "02",
+        45
+      ],
+      [
+        "02",
+        46
+      ],
+      [
+        "02",
+        47
+      ],
+      [
+        "02",
+        48
+      ],
+      [
+        "02",
+        49
+      ],
+      [
+        "02",
+        50
+      ],
+      [
+        "02",
+        51
+      ],
+      [
+        "02",
+        52
+      ],
+      [
+        "02",
+        53
+      ],
+      [
+        "02",
+        54
+      ],
+      [
+        "02",
+        55
+      ],
+      [
+        "02",
+        56
+      ],
+      [
+        "02",
+        57
+      ],
+      [
+        "02",
+        58
+      ],
+      [
+        "02",
+        59
+      ],
+      [
+        "02",
+        60
+      ],
+      [
+        "02",
+        61
+      ],
+      [
+        "02",
+        62
+      ],
+      [
+        "02",
+        63
+      ],
+      [
+        "02",
+        64
+      ],
+      [
+        "02",
+        65
+      ],
+      [
+        "02",
+        66
+      ],
+      [
+        "02",
+        67
+      ],
+      [
+        "02",
+        68
+      ],
+      [
+        "02",
+        69
+      ],
+      [
+        "02",
+        70
+      ],
+      [
+        "02",
+        71
+      ],
+      [
+        "02",
+        72
+      ],
+      [
+        "02",
+        73
+      ],
+      [
+        "02",
+        74
+      ],
+      [
+        "02",
+        75
+      ],
+      [
+        "02",
+        76
+      ],
+      [
+        "02",
+        77
+      ],
+      [
+        "02",
+        78
+      ],
+      [
+        "02",
+        79
+      ],
+      [
+        "02",
+        80
+      ],
+      [
+        "02",
+        81
+      ],
+      [
+        "02",
+        82
+      ],
+      [
+        "02",
+        83
+      ],
+      [
+        "02",
+        84
+      ],
+      [
+        "02",
+        85
+      ],
+      [
+        "02",
+        86
+      ],
+      [
+        "02",
+        87
+      ],
+      [
+        "02",
+        88
+      ],
+      [
+        "02",
+        89
+      ],
+      [
+        "02",
+        90
+      ],
+      [
+        "02",
+        91
+      ]
+    ],
+    "val": [
+      [
+        "01",
+        22
+      ],
+      [
+        "01",
+        23
+      ],
+      [
+        "01",
+        24
+      ],
+      [
+        "01",
+        25
+      ],
+      [
+        "01",
+        26
+      ],
+      [
+        "01",
+        27
+      ],
+      [
+        "01",
+        28
+      ],
+      [
+        "01",
+        29
+      ],
+      [
+        "01",
+        30
+      ],
+      [
+        "01",
+        31
+      ],
+      [
+        "01",
+        32
+      ],
+      [
+        "01",
+        33
+      ],
+      [
+        "01",
+        34
+      ],
+      [
+        "01",
+        35
+      ],
+      [
+        "01",
+        36
+      ],
+      [
+        "01",
+        37
+      ],
+      [
+        "02",
+        22
+      ],
+      [
+        "02",
+        23
+      ],
+      [
+        "02",
+        24
+      ],
+      [
+        "02",
+        25
+      ],
+      [
+        "02",
+        26
+      ],
+      [
+        "02",
+        27
+      ],
+      [
+        "02",
+        28
+      ],
+      [
+        "02",
+        29
+      ],
+      [
+        "02",
+        30
+      ],
+      [
+        "02",
+        31
+      ],
+      [
+        "02",
+        32
+      ],
+      [
+        "02",
+        33
+      ],
+      [
+        "02",
+        34
+      ],
+      [
+        "02",
+        35
+      ],
+      [
+        "02",
+        36
+      ],
+      [
+        "02",
+        37
+      ]
+    ],
+    "patch": 256,
+    "batch": 8,
+    "max_epochs": 30,
+    "patience": 5,
+    "lr": 0.001,
+    "threshold": 0.5,
+    "lo": 0,
+    "hi": 255,
+    "torch": "2.14.1+cu130",
+    "device": "cuda",
+    "gpu_name": "Tesla T4",
+    "best_epoch": 2,
+    "val_dice": 0.9436986972445982,
+    "reference": "ST",
+    "seconds": 152.13,
+    "unet_predict_ms_per_frame": 65.9252
+  },
+  "method_b_training_summary_separate": {
+    "epochs_completed": 7,
+    "best_epoch": 2,
+    "total_training_seconds": 152.13,
+    "gpu_name": "Tesla T4",
+    "best_val_st_dice": 0.943699
+  },
+  "common_postprocessing_val_selection": {
+    "selected": {
+      "name": "post_ma180_d14",
+      "morph_ops": [
+        [
+          "open",
+          3
+        ],
+        [
+          "close",
+          5
+        ]
+      ],
+      "fill_holes": true,
+      "watershed": true,
+      "min_area": 180,
+      "min_distance": 14,
+      "h_prominence": 3.5,
+      "dist_sigma": 2.5,
+      "raw_before_post_val_mae_A": 54.4062,
+      "raw_before_post_val_mae_B": 12.7188,
+      "val_mae_A": 1.4375,
+      "val_mae_B": 1.1875,
+      "val_mean_mae_AB": 1.3125,
+      "val_total_tra": 785,
+      "tra_covered_before_A": 738,
+      "tra_covered_after_A": 693,
+      "real_nuclei_lost_by_post_A": 45,
+      "tra_covered_before_B": 745,
+      "tra_covered_after_B": 730,
+      "real_nuclei_lost_by_post_B": 15
+    },
+    "all_val_candidates": [
+      {
+        "name": "post_vize_ma250_d14",
+        "morph_ops": [
+          [
+            "open",
+            3
+          ],
+          [
+            "close",
+            5
+          ]
+        ],
+        "fill_holes": true,
+        "watershed": true,
+        "min_area": 250,
+        "min_distance": 14,
+        "h_prominence": 4.0,
+        "dist_sigma": 3.0,
+        "raw_before_post_val_mae_A": 54.4062,
+        "raw_before_post_val_mae_B": 12.7188,
+        "val_mae_A": 1.9375,
+        "val_mae_B": 1.0,
+        "val_mean_mae_AB": 1.4688,
+        "val_total_tra": 785,
+        "tra_covered_before_A": 738,
+        "tra_covered_after_A": 691,
+        "real_nuclei_lost_by_post_A": 47,
+        "tra_covered_before_B": 745,
+        "tra_covered_after_B": 730,
+        "real_nuclei_lost_by_post_B": 15
+      },
+      {
+        "name": "post_ma180_d14",
+        "morph_ops": [
+          [
+            "open",
+            3
+          ],
+          [
+            "close",
+            5
+          ]
+        ],
+        "fill_holes": true,
+        "watershed": true,
+        "min_area": 180,
+        "min_distance": 14,
+        "h_prominence": 3.5,
+        "dist_sigma": 2.5,
+        "raw_before_post_val_mae_A": 54.4062,
+        "raw_before_post_val_mae_B": 12.7188,
+        "val_mae_A": 1.4375,
+        "val_mae_B": 1.1875,
+        "val_mean_mae_AB": 1.3125,
+        "val_total_tra": 785,
+        "tra_covered_before_A": 738,
+        "tra_covered_after_A": 693,
+        "real_nuclei_lost_by_post_A": 45,
+        "tra_covered_before_B": 745,
+        "tra_covered_after_B": 730,
+        "real_nuclei_lost_by_post_B": 15
+      },
+      {
+        "name": "post_ma150_d12",
+        "morph_ops": [
+          [
+            "open",
+            3
+          ],
+          [
+            "close",
+            3
+          ]
+        ],
+        "fill_holes": true,
+        "watershed": true,
+        "min_area": 150,
+        "min_distance": 12,
+        "h_prominence": 3.0,
+        "dist_sigma": 2.0,
+        "raw_before_post_val_mae_A": 54.4062,
+        "raw_before_post_val_mae_B": 12.7188,
+        "val_mae_A": 2.0938,
+        "val_mae_B": 1.0625,
+        "val_mean_mae_AB": 1.5781,
+        "val_total_tra": 785,
+        "tra_covered_before_A": 738,
+        "tra_covered_after_A": 687,
+        "real_nuclei_lost_by_post_A": 51,
+        "tra_covered_before_B": 745,
+        "tra_covered_after_B": 732,
+        "real_nuclei_lost_by_post_B": 13
+      }
+    ]
+  },
+  "timing_and_hardware": {
+    "method_a": {
+      "hardware": "Intel64 Family 6 Model 170 Stepping 4, GenuineIntel",
+      "ms_source": "measured_cpu_pre+post(Intel64 Family 6 Model 170 Stepping 4, GenuineIntel)",
+      "mean_pre_or_infer_ms": 30.4162,
+      "mean_post_ms": 208.1072,
+      "mean_ms_per_frame": 238.5234
+    },
+    "method_b": {
+      "inference_hardware": "Tesla T4",
+      "postproc_hardware": "Intel64 Family 6 Model 170 Stepping 4, GenuineIntel",
+      "ms_source": "unet_starter_infer(Tesla T4)+measured_post(Intel64 Family 6 Model 170 Stepping 4, GenuineIntel)",
+      "unet_predict_ms_per_frame": 65.9252,
+      "mean_post_ms": 209.8939,
+      "mean_ms_per_frame": 275.8191
+    }
+  },
+  "prelock_test_ref_read_counts": {
+    "stage4_masks": 0,
+    "stage5_features": 0,
+    "stage6_selection": 0,
+    "stage7_lock": 0
+  },
+  "selected_features_summary": {
+    "A": {
+      "nucleus_selected": {
+        "top_10": [
+          "tex_homogeneity",
+          "int_skewness",
+          "tex_correlation",
+          "int_kurtosis",
+          "shp_minor_axis",
+          "shp_major_axis",
+          "shp_solidity",
+          "shp_perimeter",
+          "shp_eccentricity",
+          "shp_circularity"
+        ],
+        "top_5": [
+          "tex_homogeneity",
+          "int_skewness",
+          "tex_correlation",
+          "int_kurtosis",
+          "shp_minor_axis"
+        ],
+        "top_3": [
+          "tex_homogeneity",
+          "int_skewness",
+          "tex_correlation"
+        ],
+        "top_1": [
+          "tex_homogeneity"
+        ]
+      },
+      "nucleus_actual_sizes": {
+        "top_10": 10,
+        "top_5": 5,
+        "top_3": 3,
+        "top_1": 1
+      },
+      "frame_top10": [
+        "tex_homogeneity__mean",
+        "int_median__std",
+        "int_max__mean",
+        "int_median__median",
+        "int_max__median",
+        "int_skewness__mean",
+        "int_entropy__std",
+        "int_kurtosis__median",
+        "shp_area__std",
+        "shp_solidity__median"
+      ]
+    },
+    "B": {
+      "nucleus_selected": {
+        "top_10": [
+          "tex_homogeneity",
+          "int_skewness",
+          "tex_correlation",
+          "int_kurtosis",
+          "shp_circularity",
+          "shp_perimeter",
+          "shp_solidity",
+          "shp_minor_axis",
+          "shp_major_axis",
+          "int_min"
+        ],
+        "top_5": [
+          "tex_homogeneity",
+          "int_skewness",
+          "tex_correlation",
+          "int_kurtosis",
+          "shp_circularity"
+        ],
+        "top_3": [
+          "tex_homogeneity",
+          "int_skewness",
+          "tex_correlation"
+        ],
+        "top_1": [
+          "tex_homogeneity"
+        ]
+      },
+      "nucleus_actual_sizes": {
+        "top_10": 10,
+        "top_5": 5,
+        "top_3": 3,
+        "top_1": 1
+      },
+      "frame_top10": [
+        "int_median__std",
+        "tex_homogeneity__mean",
+        "int_median__median",
+        "int_skewness__mean",
+        "int_max__std",
+        "int_entropy__std",
+        "tex_correlation__mean",
+        "int_skewness__median",
+        "tex_correlation__median",
+        "tex_asm__std"
+      ]
+    }
+  },
+  "d11_single_threshold_rules": {
+    "A": {
+      "feature": "tex_homogeneity",
+      "mu0_train": -0.763481,
+      "mu1_train": 0.580444,
+      "threshold": -0.091519,
+      "class1_higher": true
+    },
+    "B": {
+      "feature": "tex_homogeneity",
+      "mu0_train": -0.622972,
+      "mu1_train": 0.49598,
+      "threshold": -0.063496,
+      "class1_higher": true
+    }
+  },
+  "d12_val_majority_selection": {
+    "A": {
+      "selected_source": "D10",
+      "selected_dim": 3,
+      "val_balanced_accuracy_by_candidate": {
+        "D10": 1.0,
+        "D09": 1.0,
+        "D08": 1.0
+      }
+    },
+    "B": {
+      "selected_source": "D10",
+      "selected_dim": 3,
+      "val_balanced_accuracy_by_candidate": {
+        "D10": 1.0,
+        "D09": 1.0,
+        "D08": 1.0
+      }
+    }
+  },
+  "d15_constant_nuclei_counts": {
+    "A": {
+      "constant_nuclei_train": 0,
+      "constant_nuclei_val": 0,
+      "constant_nuclei_test": 0
+    },
+    "B": {
+      "constant_nuclei_train": 0,
+      "constant_nuclei_val": 0,
+      "constant_nuclei_test": 0
+    }
+  },
+  "experiment_dimensions": {
+    "A-D01": "8",
+    "A-D02": "8",
+    "A-D03": "8",
+    "A-D04": "16",
+    "A-D05": "16",
+    "A-D06": "16",
+    "A-D07": "24",
+    "A-D08": "10",
+    "A-D09": "5",
+    "A-D10": "3",
+    "A-D11": "1",
+    "A-D12": "3 (D10)",
+    "A-D13": "72",
+    "A-D14": "10",
+    "A-D15": "16",
+    "A-D16": "D15",
+    "B-D01": "8",
+    "B-D02": "8",
+    "B-D03": "8",
+    "B-D04": "16",
+    "B-D05": "16",
+    "B-D06": "16",
+    "B-D07": "24",
+    "B-D08": "10",
+    "B-D09": "5",
+    "B-D10": "3",
+    "B-D11": "1",
+    "B-D12": "3 (D10)",
+    "B-D13": "72",
+    "B-D14": "10",
+    "B-D15": "16",
+    "B-D16": "D15"
+  },
+  "locked_before_test_metrics": true
+}
