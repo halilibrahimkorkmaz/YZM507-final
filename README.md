@@ -69,7 +69,7 @@ Her çekirdek için **24 öznitelik** (8 maske-içi birinci derece yoğunluk, 8 
 
 - Eğitilen U-Net model ağırlığı (`best_model.pth`, 7.82 MB) `.gitignore` kuralı gereği GitHub deposuna **konmamıştır**.
 - Dosyanın bütünlük özeti (`SHA-256: 7d0062eeb5c0c8a77d2f2550eb0509769fea93f677b5d75b3cfdd87eed56eea9`) `LOCK.json` içinde kayıtlıdır.
-- Model ağırlık dosyası dersin özel teslim ortamında paylaşılır (erişim bağlantısı: `<BAĞLANTI_YAZ>`).
+- Model ağırlık dosyası herkese açık bir bağlantı yerine dersin özel teslim ortamında (**STIX Üsküdar**) ayrıca paylaşılmaktadır.
 
 ---
 
